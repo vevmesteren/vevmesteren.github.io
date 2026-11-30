@@ -131,7 +131,7 @@ if [ "$DRAFT" = true ]; then
 else
     git commit -m "Publish: $TITLE ($DATE)"
 fi
-git push origin main
+git-app --repo vevmesteren/vevmesteren.github.io -- push origin main
 
 if [ "$DRAFT" = true ]; then
     echo "SUCCESS: Drafted /$COLLECTION/$SLUG/ (not visible to public — draft: true)"

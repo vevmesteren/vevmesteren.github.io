@@ -118,6 +118,6 @@ git checkout main 2>/dev/null || true
 git pull origin main 2>/dev/null || true
 git add "src/content/radar/$SLUG.md"
 git commit -m "Radar: $TITLE ($DATE)"
-git push origin main
+git-app --repo vevmesteren/vevmesteren.github.io -- push origin main
 
 echo "SUCCESS: Published /radar/$SLUG/ — deploy workflow triggered"
