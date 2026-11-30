@@ -5,11 +5,22 @@ date: 2026-11-19
 domain: banking
 tags: [agentic-banking-radar, banking, ai-agents, know-your-agent, regulation]
 sources:
-  - https://www.mas.gov.sg/news/speeches/2026/keynote-address-by-md-at-the-singapore-fintech-festival-2026
-  - https://www.mas.gov.sg/news/media-releases/2026/mas-announces-successful-issuance-of-tokenised-mas-bills-on-the-singapore-dollar-test-network
-  - https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026
-  - https://bankofcanada.ca/2026/11/bank-of-canada-designates-rtr-as-a-prominent-payment-system
+  - https://businesstimes.com.sg/companies-markets/mas-lays-groundwork-ai-agents-make-payments-manage-funds-proposed-safeguards
+  - https://hubbis.com/news/mas-outlines-know-your-agent-protocol-and-agentic-money-sandbox-warns-against-sharing-financial-logins-with-ai-agents
+  - https://ffnews.com/news/advancing-the-future-of-finance-from-foundation-to-scale-keynote-address-by-mr-c-febc3bfe
   - https://www.osfi-bsif.gc.ca/en/news/backgrounder-targeted-amendment-guideline-b-10-consumer-driven-banking
+  - https://www.mccarthy.ca/en/insights/blogs/techlex/canada-s-consumer-driven-banking-framework-advances-with-draft-accreditation-guidelines
+  - https://www.fasken.com/en/knowledge/2026/11/open-banking-milestone-draft-supervisory-guidelines-for-consumer-driven-banking-released
+  - https://www.bankofcanada.ca/2026/11/bank-of-canada-designates-rtr-as-a-prominent-payment-system/
+  - https://www.payments.ca/canadas-real-time-rail-quarterly-update-jude-pinto-2026-q4
+  - https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy
+  - https://www.interac.ca/en/content/business/interac-statement-on-the-launch-of-canadas-real-time-rail
+  - https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026
+  - https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai
+  - https://www.mastercard.com/global/en/news-and-trends/press/2026/september/new-trust-and-intelligence-services.html
+  - https://www.mastercard.com/global/en/news-and-trends/press/2026/october/Mastercard-Agent-Pay-for-Machines-in-action.html
+  - https://www.reuters.com/technology/payment-firms-visa-mastercard-ant-international-team-up-ai-agent-trust-framework-2026-09-10
+  - https://www.capgemini.com/insights/expert-perspectives/the-rise-of-agentic-payments-when-treasury-systems-become-autonomous-bankers
 draft: false
 ---
 

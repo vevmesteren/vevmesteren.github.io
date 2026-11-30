@@ -5,14 +5,21 @@ date: 2026-11-03
 domain: enterprise
 tags: [enterprise-harness-radar, ai-agents, governance]
 sources:
-  - https://www.bcg.com/publications/2026/harness-engineering-scale-agentic-ai
-  - https://openai.com/index/harness-engineering/
-  - https://labs.cloudsecurityalliance.org/research/csa-research-note-agent-governance-reasoning-gap-20260831-cs
-  - https://arxiv.org/pdf/2608.10153v1
-  - https://capgemini.com/ca-en/insights/expert-perspectives/building-control-foundations-for-trusted-agentic-ai
-  - https://nerdleveltech.com/microsoft-agent-365-ga-ai-agent-control-plane
-  - https://capability.ai/newsletter/signal-edition-15
-  - https://lenshq.io/blog/why-ai-agents-fail-in-production/
+  - https://blog.coforge.com/blog/the-3-layers-of-enterprise-ai-from-prompts-to-context-to-intent
+  - https://www.forbes.com/councils/forbestechcouncil/2026/04/22/from-okrs-to-intent-engineering-a-new-framework-for-agentic-ai
+  - https://www.schellman.com/hubfs/Research-Report-2026-State-of-AI-Governance.pdf
+  - https://www.harness.io/state-of-agent-dlc-2026
+  - https://snowflake.com/en/blog/engineering/enterprise-mcp-gateway-ai-agent-governance
+  - https://www.cio.com/article/4136798/the-agentic-enterprise-why-value-streams-and-capability-maps-are-your-new-governance-control-plane.html
+  - https://arxiv.org/html/2601.08687
+  - https://www.microsoft.com/insidetrack/blog/governing-ai-agents-at-scale-lessons-from-our-journey-at-microsoft/
+  - https://alignbase.ai/blogs/ai-agent-alignment-for-enterprises/
+  - https://keyholesoftware.com/agentic-harness/
+  - https://aigovernance.com/news/ibms-third-party-agent-governance-guide-sets-an-enterprise-control-baseline
+  - https://aigovernance.com/news/microsofts-50-million-agent-scale-exposes-the-vendor-control-vs-enterprise-accountability-gap
+  - https://agentgovernancereview.com/posts/agentic-ai-failures-and-post-mortems-in-production
+  - https://medium.com/system-design-mastery-series/production-postmortems-3-the-agent-that-got-worse-the-longer-it-ran-1b9ffa830beb
+  - https://www.dataiku.com/blog/ai-agent-governance-guide
 draft: false
 ---
 

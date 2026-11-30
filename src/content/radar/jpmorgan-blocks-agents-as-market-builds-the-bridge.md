@@ -6,12 +6,18 @@ domain: banking
 tags: [agentic-banking-radar, banking, ai-agents, payments, agent-identity]
 sources:
   - https://americanbanker.com/news/jpmorgan-warns-of-risks-to-consumers-who-rely-on-ai-agents
+  - https://americanbanker.com/news/ai-agent-bank-runs-possible-but-unlikely-experts-say
+  - https://aistockwire.com/blog/jpmorgan-jpm-blocks-ai-agents-meta-muse-instinct-dimon-october-2026
   - https://stories.td.com/ca/en/news/2026-10-13-td-expands-agentic-ai-across-mortgage-operations-to-make-ban
+  - https://ca.finance.yahoo.com/news/td-expands-agentic-ai-across-093000625.html
   - https://finance.yahoo.com/technology/ai/articles/crossmint-launches-agent-commerce-toolkit-133000510.html
   - https://kucoin.com/news/flash/hong-kong-bank-and-tech-firm-test-ai-agent-micro-payments-using-tokenized-deposits
   - https://startupfortune.com/self-labs-launches-agent-vault-as-banks-lock-ai-agents-out-of-accounts
   - https://arxiv.org/abs/2510.07645
-  - https://finance.yahoo.com/markets/crypto/articles/sap-just-added-stablecoin-settlement-162618682.html
+  - https://ar5iv.labs.arxiv.org/html/2510.07645
+  - https://www.mckinsey.com/capabilities/operations/our-insights/ai-in-asia-reimagining-banking-operations-through-agentic-ai
+  - https://www.mckinsey.com/capabilities/operations/our-insights/the-paradigm-shift-how-agentic-ai-is-redefining-banking-operations
+  - https://www.finance-investissement.com/actualites/les-operations-bancaires-reinventees-par-lia/
 draft: false
 ---
 

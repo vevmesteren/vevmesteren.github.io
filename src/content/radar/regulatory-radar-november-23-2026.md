@@ -10,7 +10,9 @@ sources:
   - https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/capital-liquidity-treatment-crypto-asset-exposures-banking-guideline-2027
   - https://www.occ.treas.gov/news-issuances/bulletins/2026/bulletin-2026-54.html
   - https://mas.gov.sg/publications/monographs-or-information-paper/2026/safeguards-for-agentic-finance-at-runtime
+  - https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai
   - https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-draft-technical-standards-institutions-operational-risk-management
+  - https://www.bis.org/speeches/20261103-navigating-financial-stability-age-ai
 draft: false
 ---
 

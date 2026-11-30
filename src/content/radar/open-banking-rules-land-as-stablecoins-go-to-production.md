@@ -6,13 +6,21 @@ domain: banking
 tags: [agentic-banking-radar, banking, ai-agents, open-banking, stablecoins]
 sources:
   - https://gazette.gc.ca/rp-pr/p1/2026/2026-06-27/html/reg3-eng.html
+  - https://lois.justice.gc.ca/eng/acts/C-36.78/FullText.html
+  - https://www.canada.ca/en/department-finance/programs/financial-sector-policy/open-banking-implementation/budget-2025-canadas-framework-for-consumer-driven-banking.html
+  - https://www.bankofcanada.ca/regulatory-oversight/consumer-driven-banking/
   - https://www.mckinsey.com.br/industries/financial-services/our-insights/how-gen-ai-agents-threaten-retail-banks-customer-relationships
   - https://www.nbc.ca/content/dam/bnc/a-propos-de-nous/relations-investisseurs/assemblee-annuelle/2026/nbc-circular-2026.pdf
+  - https://www.nbc.ca/content/dam/bnc/a-propos-de-nous/relations-investisseurs/assemblee-annuelle/2026/nbc-2026-agm-voting-results.pdf
+  - https://ca.linkedin.com/in/juliencrowe
   - https://pulseofnations.lol/fiserv-stablecoin
+  - https://www.fiserv.com/digital-assets
   - https://ffnews.com/news/chime-announces-agreement-to-acquire-stride-bank-c75b7c2e
   - https://www.ey.com/en_us/insights/banking-capital-markets/agentic-ai-in-banking-reshapes-competition-and-control
   - https://www.americanbanker.com/news/nubank-launches-in-the-u-s-through-a-sponsor-bank
+  - https://payspacemagazine.com/news/nubank-launches-us-deposit-accounts-and-partners-with-sygnum-on-digital-assets
   - https://reports.weforum.org/docs/WEF_The_AI_Playbook_for_Financial_Services_2026.pdf
+  - https://initiatives.weforum.org/ai-in-financial-services/home
 draft: false
 ---
 

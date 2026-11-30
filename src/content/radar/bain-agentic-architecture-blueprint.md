@@ -6,13 +6,21 @@ domain: banking
 tags: [agentic-banking-radar, banking, ai-agents, architecture]
 sources:
   - https://bain.com/pt-br/insights/the-three-layers-of-an-agentic-ai-platform
+  - https://bain.com/it/insights/governance-trust-and-the-data-foundation
+  - https://bain.com/de/insights/from-roadmap-to-reality-phasing-agentic-ai-into-production
+  - https://bain.com/insights/what-it-takes-to-build-the-ai-native-modern-bank
   - https://insideai.news/news/ai-safety/canada-regulator-warns-banks-of-anthropic-claude-mythos-cyber-risks/4033
+  - https://verifywise.ai/de/blog/osfi-e-23-ai-model-risk-management-canada
+  - https://gshfinancial.com/insights/osfi-e23-model-risk-explainable-ai-lending.html
   - https://www.redcompasslabs.com/insights/iso-20022-is-arriving-all-at-once-for-us-banks/
+  - https://www.jpmorgan.com/insights/payments/fx-cross-border/iso-20022-migration
+  - https://www.kyriba.com/blog/iso-20022-corporate-treasury-2026/
   - https://www.lewissilkin.com/insights/2026/04/28/stablecoins-ai-agents-and-open-banking-the-uks-vision-for-payment-services-reg-102mr1s
-  - https://investors.fiserv.com/news-releases/news-release-details/fiserv-launches-agentos-operating-system-agentic-ai-banking
-  - https://www.elibrary.imf.org/view/journals/068/2026/004/article-A001-en.xml
-  - https://ccgcatalyst.com/thought-leadership/research-snapshot/sector-spotlight-ai-agents-and-connectors-for-banks-and-credit-unions
   - https://www.fisglobal.com/about-us/media-room/press-release/2026/fis-launches-embedded-banking-platform
+  - https://www.elibrary.imf.org/view/journals/068/2026/004/article-A001-en.xml
+  - https://bian.org/news-room/bian-unveils-new-service-landscape-14-0-to-accelerate-ai-ready-banking-architecture/
+  - https://globalbankingandfinance.com/why-deposit-competition-is-becoming-a-strategic-banking-issue-again
+  - https://www.curinos.com/insights/curinos-perspective-profitable-deposit-growth-ai
 draft: false
 ---
 

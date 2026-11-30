@@ -5,12 +5,25 @@ date: 2026-09-29
 domain: enterprise
 tags: [enterprise-harness-radar, ai-agents, governance, knowledge-layer]
 sources:
-  - https://neo4j.com/blog/agentic-ai/enterprise-knowledge-layer
-  - https://siliconangle.com/2026/09/25/collibra-brings-runtime-governance-enterprise-ai-agents-neo4jgraphsummit/
+  - https://arxiv.org/abs/2609.00006
   - https://www.productcompass.pm/p/intent-engineering-framework-for-ai-agents
   - https://attacca.ai/book/ch12-intent-engineering
-  - https://www.thoughtworks.com/en-us/insights/blog/generative-ai/operating-model-enterprise-ai-agent-reliability
+  - https://substratics.com/articles/operators/rule-of-two-operationalized.html
   - https://www.gartner.com/en/newsroom/press-releases/2026-05-26-gartner-says-applying-uniform-governance-across-ai-agents-will-lead-to-enterprise-ai-agent-failure
+  - https://www.thoughtworks.com/en-us/insights/blog/generative-ai/operating-model-enterprise-ai-agent-reliability
+  - https://www.truefoundry.com/blog/etclovg-agent-harness-reliability-gateway
+  - https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/agents-unleashed-what-leaders-need-to-know-about-agentic-ai
+  - https://www.agentsplayground.com/agent-economics-benchmark-2026
+  - https://arvinpatel.com/redefining-agent-economics-what-30-ai-leaders-revealed-about-the-business-of-agents
+  - https://www.langchain.com/blog/agent-economics-and-token-efficiency
+  - https://neo4j.com/blog/agentic-ai/enterprise-knowledge-layer
+  - https://siliconangle.com/2026/09/25/collibra-brings-runtime-governance-enterprise-ai-agents-neo4jgraphsummit/
+  - https://www.tonyerwin.com/2026/08/building-production-agentic-ai-at-ibm.html
+  - https://www.langchain.com/blog/how-toyota-north-america-put-enterprise-ai-on-the-balance-sheet-with-deep-agents-and-langsmith
+  - https://monday.com/blog/engineering/building-feed-agent-harness
+  - https://www.nvidia.com/en-us/ai-data-science/solutions/ai-agents/nim-agent-blueprints/
+  - https://www.msci.com/our-solutions/ai-and-data-science/agentic-ai
+  - https://atlan.com/know/gartner/key-takeaways-from-gartner-da-summit-2026
   - https://blog.open-metadata.org/the-enterprise-ai-moat-isnt-the-model-81f8f669e8d3
   - https://www.businesswire.com/news/home/20260506556902/en/Atlassian-Opens-Up-Its-Teamwork-Graph-to-Power-Agentic-Work-Across-the-Enterprise
 draft: false

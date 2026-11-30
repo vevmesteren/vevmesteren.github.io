@@ -5,14 +5,24 @@ date: 2026-10-13
 domain: enterprise
 tags: [enterprise-harness-radar, ai-agents, specification-engineering, context-governance]
 sources:
+  - https://www.thoughtworks.com/en-us/insights/blog/generative-ai/operating-model-enterprise-ai-agent-reliability
+  - https://resources.anthropic.com/hubfs/The%202026%20State%20of%20AI%20Agents%20Report.pdf
+  - https://link.springer.com/article/10.1007/s44163-025-00673-3
+  - https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-agent-governance-framework-gap-20260403/
+  - https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control
+  - https://atlan.com/know/context-layer-for-ai-agents/
+  - https://arxiv.org/pdf/2607.07721
+  - https://github.com/plausibleba/ba-skills
+  - https://vcgadvisory.com.au/services/operating-model
+  - https://community.ibm.com/community/user/blogs/philip-dsouza/2026/07/13/why-the-ai-harness-is-now-key-to-enterprise-ai-suc
   - https://arxiv.org/pdf/2603.09619
   - https://arxiv.org/html/2604.11623v2
-  - https://www.thoughtworks.com/en-us/insights/blog/generative-ai/operating-model-enterprise-ai-agent-reliability
   - https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/documents/ey-gl-pilot-to-production-failures-09-2026.pdf
-  - https://labs.cloudsecurityalliance.org/agentic/agentic-identity-governance-framework-v1/
+  - https://cognizant.com/us/en/insights/insights-blog/enterprise-agentic-ai-context-layer-challenges
   - https://www.pwc.com/us/en/intelligent-enterprise/scaling-the-agentic-enterprise.html
-  - https://resources.anthropic.com/hubfs/The%202026%20State%20of%20AI%20Agents%20Report.pdf
-  - https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-agent-governance-framework-gap-20260403/
+  - https://safeguard.sh/resources/blog/enterprise-ai-agent-deployment-lessons-2026
+  - https://labs.cloudsecurityalliance.org/agentic/agentic-identity-governance-framework-v1/
+  - https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/strategy/documents/ey-gl-how-agentic-ai-can-help-unlock-enterprise-value-at-scale-08-2026.pdf
 draft: false
 ---
 

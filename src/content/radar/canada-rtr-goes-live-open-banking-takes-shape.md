@@ -6,13 +6,25 @@ domain: fintech
 tags: [fintech-radar, fintech, banking, ai-agents, stablecoins]
 sources:
   - https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy
+  - https://www.bankofcanada.ca/2026/11/bank-of-canada-designates-rtr-as-a-prominent-payment-system/
   - https://www.canada.ca/en/department-finance/news/2026/11/canada-takes-next-steps-in-implementing-the-consumer-driven-banking-framework.html
+  - https://laws.justice.gc.ca/eng/acts/C-36.78/FullText.html
+  - https://pnc.mediaroom.com/2026-11-09-PNC-Bank-Launches-Incoming-Stablecoin-Payments-for-Corporate-and-Institutional-Banking-Clients
   - https://theblock.co/news/business/2026-11-09-coinbase-pnc-bank-expand-partnership-with-usdc-payments-corporate-clients-436466
   - https://winthrop.com/bold-perspectives/what-banks-need-to-know-about-the-occs-final-stablecoin-rules-and-licensing-guidance
+  - https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92a.pdf
   - https://www.businesswire.com/news/home/20261104901724/en/Pliant-Raises-%2480-Million-Series-C-to-Open-B2B-Payment-Infrastructure-to-AI-Agents
+  - https://www.pymnts.com/news/investment-tracker/2026/pliant-raises-80-million-to-open-b2b-payments-to-ai-agents/
   - https://payhawk.com/en-us/blog/payhawk-series-c-280m-funding
-  - https://theblock.co/news/business/2026-11-11-deutsche-bank-goes-live-with-digital-asset-custody-service-signs-asset-management-deal-437851
+  - https://fintechmagazine.com/news/goldman-sachs-leads-us-280m-series-c-for-ai-native-payhawk
   - https://www.crowdfundinsider.com/2026/11/320977-wealthsimples-425m-raise-tops-this-weeks-fintech-fundings-and-acquisitions/
+  - https://theblock.co/news/business/2026-11-11-deutsche-bank-goes-live-with-digital-asset-custody-service-signs-asset-management-deal-437851
+  - https://decrypt.co/383067/deutsche-bank-goes-live-with-crypto-custody-after-a-five-year-buildup
+  - https://techcrunch.com/2026/11/04/revoluts-valuation-jumps-53-to-115b-in-new-share-sale-as-it-prepares-to-launch-us-bank/
+  - https://investor.bill.com/news/news-details/2026/BILL-Agrees-to-be-Acquired-by-TPG-in-Partnership-with-Corpay/
+  - https://regtechpost.com/startups/sinpex-positions-itself-as-a-key-player-in-kyb-compliance-tech
+  - https://globenewswire.com/news-release/2026/11/20/3407440/0/en/regscale-ranks-no-80-on-the-2026-deloitte-technology-fast-500.html
+  - https://tech.eu/2026/11/17/nabu-secures-eur11m-to-bring-ai-automation-to-financial-compliance
 draft: false
 ---
 

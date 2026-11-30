@@ -6,12 +6,18 @@ domain: banking
 tags: [agentic-banking-radar, banking, ai-agents, regulation]
 sources:
   - https://www.osfi-bsif.gc.ca/en/risks/technology-cyber-risk-management/technology-risk-bulletin/generative-agentic-artificial-intelligence-implications-technology-cyber-security-operational
+  - https://investors.fiserv.com/news-releases/news-release-details/fiserv-launches-agentos-operating-system-agentic-ai-banking
   - https://ccgcatalyst.com/thought-leadership/research-snapshot/sector-spotlight-ai-agents-and-connectors-for-banks-and-credit-unions
+  - https://mambu.com/en/insights/articles/intelligent-core-banking-ai
   - https://forbes.com/councils/forbesfinancecouncil/2026/08/13/banks-arent-competing-for-customers-anymore-theyre-competing-for-ai-agents
+  - https://www.mastercard.com/news/europe/en/newsroom/press-releases/en/2026/santander-and-mastercard-complete-europe-s-first-live-end-to-end-payment-executed-by-an-ai-agent/
+  - https://financialpost.com/globe-newswire/mx-and-primitive-partner-to-launch-ai-native-growth-agents-for-financial-institutions
+  - https://curinos.com/our-insights/curinos-perspective-profitable-deposit-growth-ai
   - https://www.bain.com/insights/what-it-takes-to-build-the-ai-native-modern-bank/
   - https://www.payments.ca/canadas-real-time-rail-quarterly-update-jude-pinto-2026-q3
-  - https://nocash.ro/the-battle-for-the-bank-customer
-  - https://www.openbankingexpo.com/news/dgsi-ofnc-publish-draft-technical-specifications-on-open-finance-data-portability-in-canada/
+  - https://www.payments.ca/systems-services/payment-systems/real-time-rail-payment-system
+  - https://www.fisglobal.com/about-us/media-room/press-release/2026/fis-launches-embedded-banking-platform
+  - https://ituring.ai/blog/2026/07/09/resources-webinar-aba-deposit-growth-ai-strategies-banks
 draft: false
 ---
 

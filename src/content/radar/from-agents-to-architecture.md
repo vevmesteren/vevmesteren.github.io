@@ -5,14 +5,21 @@ date: 2026-11-17
 domain: enterprise
 tags: [enterprise-harness-radar, ai-agents, governance]
 sources:
+  - https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/rethinking-enterprise-architecture-for-the-agentic-era
+  - https://wso2.com/api-platform/learn/agentic-enterprise-roadmap/
+  - https://ipnsinc.com/white-papers/Intent%20Layer%20White%20Paper%20%E2%80%93%20Ashok%20Murthy%20IPNS%20November%202026.pdf
+  - https://www.bcg.com/publications/2026/ai-agentic-deployment-maturity
+  - https://www.cead.dev/benchmarks/CEAD-benchmark-10k-tasks-safe-success-analysis
+  - https://www.deloitte.com/global/en/services/consulting/research/ai-agent-deployment-benchmark-2026.html
   - https://www.capgemini.com/insights/expert-perspectives/from-identity-governance-to-intent-governance/
   - https://www.inteqgroup.com/blog/keeping-ai-agents-aligned-business-intent
   - https://jonathangardner.io/goal-translation-infrastructure-encoding-what-your-organization-actually-wants/
   - https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261102e3a1.pdf
-  - https://blog.coforge.com/blog/the-3-layers-of-enterprise-ai-from-prompts-to-context-to-intent
-  - https://www.forbes.com/councils/forbestechcouncil/2026/04/22/from-okrs-to-intent-engineering-a-new-framework-for-agentic-ai
-  - https://www.schellman.com/hubfs/Research-Report-2026-State-of-AI-Governance.pdf
-  - https://www.harness.io/state-of-agent-dlc-2026
+  - https://aigovernance.com/news/ibms-third-party-agent-governance-guide-sets-an-enterprise-control-baseline
+  - https://aigovernance.com/news/microsofts-50-million-agent-scale-exposes-the-vendor-control-vs-enterprise-accountability-gap
+  - https://agentgovernancereview.com/posts/agentic-ai-failures-and-post-mortems-in-production
+  - https://medium.com/system-design-mastery-series/production-postmortems-3-the-agent-that-got-worse-the-longer-it-ran-1b9ffa830beb
+  - https://www.dataiku.com/blog/ai-agent-governance-guide
 draft: false
 ---
 

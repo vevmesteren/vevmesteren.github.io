@@ -11,8 +11,17 @@ sources:
   - https://www.fintech.ca/2026/11/03/bank-of-canada-opens-consultation-on-open-banking-accreditation/
   - https://betakit.com/why-fintechs-canadas-director-says-real-time-rail-needs-the-big-six-banks-to-succeed/
   - https://getpliant.com/en/press/80-million-series-c
-  - https://disruptafrica.com/2026/11/11/nigerias-rex-africa-launches-ai-native-bank-with-conversational-financial-agent/
+  - https://griffin.com/blog/series-b-announcement
+  - https://fintech.global/2026/11/12/imprint-raises-130m-as-ai-reshapes-brand-loyalty
   - https://finwire.io/news/economy-news/feds-waller-backs-responsible-payment-innovation-as-tokenization-scales
+  - https://www.reuters.com/business/finance/nubank-launches-high-yield-savings-account-credit-cards-remittances-us-2026-09-10/
+  - https://www.americanbanker.com/news/nubank-u-s-reaches-all-50-states-in-first-weeks-of-launch
+  - https://disruptafrica.com/2026/11/11/nigerias-rex-africa-launches-ai-native-bank-with-conversational-financial-agent/
+  - https://prnewswire.com/apac/news-releases/finmo-and-jp-morgan-payments-collaborate-to-help-businesses-move-and-manage-money-more-efficiently-across-borders-302941515.html
+  - https://coinalertnews.com/news/2026/11/17/tether-stables-usdt-asia-mena
+  - https://www.prnewswire.com/news-releases/2genpen-secures-second-us-patent-for-ai-powered-cross-asset-credit-analysis-302938963.html
+  - https://finance.yahoo.com/markets/crypto/articles/ai-linked-tokens-tumble-doubts-005558369.html
+  - https://canadianfintech.substack.com/p/canadian-fintech-whats-in-budget
 draft: false
 ---
 

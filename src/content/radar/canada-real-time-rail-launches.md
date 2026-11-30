@@ -6,13 +6,23 @@ domain: banking
 tags: [agentic-banking-radar, banking, ai-agents, stablecoins]
 sources:
   - https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy
+  - https://newsroom.wealthsimple.com/wealthsimple-among-first-financial-institutions-to-bring-canadas-real-time-rail-to-market
+  - https://fintech.ca/2026/11/09/canada-real-time-rail-wealthsimple-koho-first-participants
+  - https://globenewswire.com/news-release/2026/11/09/3398119/0/en/canada-launches-the-real-time-rail-bringing-24-7-payment-infrastructure-to-the-national-economy.html
   - https://www.abe-eba.eu/wp-content/uploads/2026/10/261015-ToE_Working-Group-on-Open-Finance-Working-Group_The-Agent-Ready-Bank-v1.0.pdf
-  - https://newsroom.wealthsimple.com/wealthsimple-announces-ai-assistant-penny-and-11-more-releases-at-wealthsimple-presents-something-good-is-going-to-happen
-  - https://www.ctvnews.ca/business/article/wealthsimple-launches-ai-banking-assistant-that-can-help-move-money-place-trades/
-  - https://www.wealthsimple.com/en-ca/legal/disclaimers/cadd-information-and-risk-statement
-  - https://ca.finance.yahoo.com/news/canadian-banks-blocking-personal-ai-184035595.html
-  - https://ripple.com/ripple-press/ripple-reports-banner-year-approaching-900m-product-revenue-run-rate-signs-multi-solution-partnerships/
-  - https://newsroom.wealthsimple.com/wealthsimple-raises-425-million-at-138-billion-valuation-to-accelerate-growth
+  - https://www.abe-eba.eu/2026/06/09/supercharging-embedded-finance-with-agentic-ai
+  - https://www.arnoldporter.com/en/perspectives/advisories/2026/11/occ-issues-supervisory-framework-for-bank-use-of-super-intelligence
+  - https://www.mofo.com/resources/insights/261113-occ-issues-supervisory-framework
+  - https://bain.com/insights/what-it-takes-to-build-the-ai-native-modern-bank
+  - https://backbase.com/blog/ai-native-banking-operating-system
+  - https://deloitte.com/us/en/insights/industry/financial-services/financial-services-industry-predictions/2026/ai-native-products-institutional-banking.html
+  - https://thelogic.co/news/national-bank-ceo-ai/
+  - https://financialpost.com/finance/banking/scotiabank-accelerates-ai-use-boost-productivity-manage-risks
+  - https://www.linkedin.com/pulse/we-keep-using-word-intent-i-dont-think-means-maya-dotan-phd-kh2if/
+  - https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261105~6495a0df6f.en.html
+  - https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261110~9422461bad.en.html
+  - https://www.banque-france.fr/en/governors-interventions/safeguarding-trust-and-monetary-sovereignty-digital-payments-era
+  - https://www.mas.gov.sg/news/media-releases/2026/mas-and-deutsche-bundesbank-advance-cross-border-digital-asset-settlement-connectivity
 draft: false
 ---
 

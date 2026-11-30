@@ -6,13 +6,28 @@ domain: banking
 tags: [agentic-banking-radar, banking, ai-agents, regulation, charter]
 sources:
   - https://mccarthy.ca/en/insights/blogs/techlex/managing-the-ai-risks-in-the-financial-sector-osfi-s-bulletin-on-generative-and-agentic-artificial-intelligence
+  - https://verifywise.ai/de/blog/osfi-e-23-ai-model-risk-management-canada
+  - https://mcmillan.ca/insights/publications/osfi-pivots-to-agile-framework-for-effective-management-of-ai-risks-and-opportunities
+  - https://aicompliancevendors.com/blog/osfi-e23-final-guideline-canadian-banks-2026
   - https://www.americanbanker.com/news/revolut-wins-us-charter-with-limits-on-four-products
+  - https://www.reuters.com/business/finance/revolut-wins-conditional-us-banking-license-2026-09-03
+  - https://resources.nvidia.com/en-us-financial-services-industry/revolut-builds-a-transaction-foundation-model-1185435
+  - https://arxiv.org/html/2604.08649v1
+  - https://nebius.com/customer-stories/revolut
+  - https://sifted.eu/sector/fintech
   - https://www.nbc.ca/about-us/news-media/press-release/2026/20260831-final-key-approvals-lbc-transactions.html
+  - https://www.nbc.ca/about-us/news-media/press-release/2026/20260626-Minister-Finance-approves-acquisition.html
+  - https://www.nbc.ca/en/welcome/lbc.html
+  - https://ncfacanada.org/laurentian-bank-fairstone-final-approvals
+  - https://www.questrade.com/company/news/questrade-unveils-agentic-finance-new-brand
   - https://www.cbc.ca/news/business/questrade-bank-approval-9.6964754
   - https://ar5iv.labs.arxiv.org/html/2510.07645
+  - https://rytbank.com/about
   - https://www.deloitte.com/us/en/insights/industry/financial-services/bank-customers-generative-ai-trust.html
+  - https://www.fsb.org/2026/06/fsb-issues-sound-practices-for-responsible-ai-adoption-in-finance/
   - https://www.fsb.org/uploads/P100626.pdf
-  - https://kriegdevault.com/insights/state-regulators-unveil-ai-supervisory-framework-for-financial-institutions
+  - https://www.g20.in/en/documents/g20-new-delhi-leaders-declaration.html
+  - https://www.kriegdevault.com/insights/state-regulators-unveil-ai-supervisory-framework-for-financial-institutions
 draft: false
 ---
 

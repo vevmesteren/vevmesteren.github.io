@@ -7,12 +7,15 @@ tags: [agent-resilience-radar, harness-engineering, identity, enforcement, regul
 sources:
   - https://labs.cloudsecurityalliance.org/research/csa-research-note-correlated-outages-ai-platform-concentrati
   - https://developers.redhat.com/articles/2026/11/12/agent-harness-engineering-separating-model-capabilities-enforcement
-  - https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems
   - https://www.osfi-bsif.gc.ca/en/risks/technology-cyber-risk-management/technology-risk-bulletin/generative-agentic-artificial-intelligence-implications-technology-cyber-security-operational
-  - https://blog.modelcontextprotocol.io/posts/mcp-roadmap
-  - https://www.saviynt.com/blog/ai-agent-identity-governance-pocketos
-  - https://unu.edu/sites/default/files/2026-07/Engineering_and_Governing_the_Agent_Harness.pdf
-  - https://datatracker.ietf.org/doc/html/draft-ietf-wimse-aims-01
+  - https://www.bcg.com/publications/2026/harness-engineering-scale-agentic-ai
+  - https://aws.amazon.com/blogs/architecture/inside-an-enterprise-ai-agent-a-governed-observable-loop-architecture/
+  - https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf
+  - https://arxiv.org/pdf/2610.02503v1
+  - https://opensource.microsoft.com/blog/2026/04/02/introducing-the-agent-governance-toolkit-open-source-runtime-security-for-ai-agents/
+  - https://www.bcg.com/publications/2026/building-enterprise-ai-agents-in-regulated-industries
+  - https://apptad.com/insights/when-your-agent-goes-wrong-a-post-mortem-playbook/
+  - https://blog.modelcontextprotocol.io/posts/2026-mcp-roadmap/
 draft: false
 ---
 

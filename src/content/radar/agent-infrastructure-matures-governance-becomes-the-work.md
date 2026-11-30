@@ -6,15 +6,24 @@ domain: architecture
 tags: [radar, architecture]
 sources:
   - https://futurumgroup.com/insights/ai-agents-gain-an-open-runtime-as-agent-governance-lags-at-kubecon-cloudnativecon-na-2026/
-  - https://opensource.microsoft.com/blog/2026/11/10/whats-new-with-microsoft-in-open-source-and-kubernetes-at-kubecon-north-america-2026/
+  - https://platformengineering.org/blog/how-platform-engineering-2-0-governs-the-new-digital-workforce-the-ai-agents
+  - https://www.datadoghq.com/blog/golden-paths-for-ai-agents/
+  - https://platformengineering.com/features/your-newest-platform-user-is-an-ai-agent-build-it-a-golden-path
   - https://cncf.io/blog/2026/11/10/istio-enables-global-availability-for-all-workloads-traditional-agentic-and-beyond
   - https://www.thoughtmachine.net/press-releases/cibc
   - https://aws.amazon.com/solutions/case-studies/nbc-bedrock
   - https://developers.googleblog.com/scaling-ai-agent-infrastructure-with-the-mcp-stateless-updates
-  - https://platformengineering.org/blog/how-platform-engineering-2-0-governs-the-new-digital-workforce-the-ai-agents
-  - https://www.datadoghq.com/blog/golden-paths-for-ai-agents/
-  - https://nirmata.com/2026/11/13/kubecon-cloudnativecon-north-america-2026-recap/
   - https://arxiv.org/html/2606.30317v1
+  - https://arxiv.org/html/2601.11595v2
+  - https://openchoreo.dev/blog/what-it-really-takes-to-build-an-internal-developer-platform-with-backstage
+  - https://www.galleonconsultants.com/insights/data-lakehouse-vs-mesh-2026-verdict
+  - https://soda.io/blog/data-contracts-template-gallery-finance
+  - https://www.byteci.com/wp/api-governance-lifecycle.html
+  - https://nirmata.com/2026/11/13/kubecon-cloudnativecon-north-america-2026-recap/
+  - https://opensource.microsoft.com/blog/2026/11/10/whats-new-with-microsoft-in-open-source-and-kubernetes-at-kubecon-north-america-2026/
+  - https://thetechintuition.com/blog/prime-video-microservices-to-monolith
+  - https://sysdesignprep.com/guides/event-sourcing-and-cqrs
+  - https://www.nilus.be/blog/data_consistency_observability_in_distributed_systems/
 draft: false
 ---
 

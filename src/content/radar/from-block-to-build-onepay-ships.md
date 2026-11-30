@@ -7,12 +7,20 @@ tags: [agentic-banking-radar, banking, ai-agents, open-banking]
 sources:
   - https://www.onepay.com/newsroom/announcing-agentic-banking
   - https://www.lead.bank/blog/leading-into-the-ai-revolution
-  - https://americanbanker.com/news/jpmorgan-warns-of-risks-to-consumers-who-rely-on-ai-agents
-  - https://aistockwire.com/blog/jpmorgan-jpm-blocks-ai-agents-meta-muse-instinct-dimon-october-2026
-  - https://startupfortune.com/self-labs-launches-agent-vault-as-banks-lock-ai-agents-out-of-accounts
-  - https://stories.td.com/ca/en/news/2026-10-13-td-expands-agentic-ai-across-mortgage-operations-to-make-ban
-  - https://finance.yahoo.com/technology/ai/articles/crossmint-launches-agent-commerce-toolkit-133000510.html
-  - https://kucoin.com/news/flash/hong-kong-bank-and-tech-firm-test-ai-agent-micro-payments-using-tokenized-deposits
+  - https://www.mckinsey.com/~/media/mckinsey/industries/financial%20services/our%20insights/global%20banking%20annual%20review/global-banking-annual-review-2026-precision-with-speed_final.pdf
+  - https://ffnews.com/news/embargoed-news-backbase-puts-agentic-ai-in-customers-hands-with-an-audit-trail-a-731530a5
+  - https://thelogic.co/news/national-bank-ceo-ai/
+  - https://fintech.global/2026/10/16/customers-bank-bets-on-palantir-to-become-ai-native
+  - https://securities.io/customers-bank-taps-palantir-to-rebuild-deposit-onboarding
+  - https://fintechmagazine.com/news/customers-bank-going-ai-native-with-palantir
+  - https://curinos.com/insights/curinos-perspective-next-deposit-customer-may-be-ai-agent-sid-singh-bank-ai-pay-off
+  - https://www.fintechbrainfood.com/p/revolut-foundation-model
+  - https://fisglobal.com/about-us/media-room/press-release/2026/fis-launches-embedded-banking-platform
+  - https://americanbanker.com/news/tell-me-what-you-think-challenges-of-managing-ai-users
+  - https://marketsandmarkets.com/Market-Reports/ai-agents-in-financial-services-market-19058072.html
+  - https://www.bankingdive.com/news/rtp-pilot-2027-cross-border-real-time-payments-bny-jpmorgan-bofa-deutsche-santander/828864/
+  - https://www.osfi-bsif.gc.ca/en/risks/technology-cyber-risk-management/technology-risk-bulletin/frontier-artificial-intelligence-implications-technology-cyber-security-operational-resilience
+  - https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/guideline-e-23-model-risk-management-2027
 draft: false
 ---
 

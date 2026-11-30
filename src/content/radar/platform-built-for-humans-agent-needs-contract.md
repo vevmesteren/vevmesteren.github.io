@@ -7,12 +7,18 @@ tags: [architecture-radar, architecture, ai-agents, open-banking, platform-engin
 sources:
   - https://platformengineering.org/blog/agent-first-idp-how-big-tech-and-the-clouds-are-preparing-platforms-for-agents
   - https://www.canada.ca/en/department-finance/programs/financial-sector-policy/open-banking-implementation/budget-2025-canadas-framework-for-consumer-driven-banking.html
+  - https://www.bankofcanada.ca/wp-content/uploads/2026/06/discussion-note-deliverables-dependencies-may-12-2026.pdf.pdf
   - https://bex.co/blog/2026/09/18/backstage-cncf-adopt-mcp-server-agentic-idp
+  - https://www.redhat.com/en/about/press-releases/red-hat-advances-red-hat-developer-hub-agent-ready-enterprise-developer-portal
   - https://arxiv.org/html/2602.23193
+  - https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/agentic-ai-serverless/agentic-ai-serverless.pdf
   - https://arxiv.org/html/2611.06389v1
+  - https://infoq.com/articles/distributed-systems-microservices-agentic-ai
   - https://nordicapis.com/how-api-governance-is-evolving-in-the-agentic-era/
+  - https://www.deloitte.com/us/en/services/consulting/articles/api-governance-agentic-ai.html
   - https://www.thoughtworks.com/en-us/insights/blog/data-strategy/the-state-of-data-mesh-in-2026-from-hype-to-hard-won-maturity
   - https://github.com/cncf/toc/issues/1746
+  - https://www.cloudflare.com/connect/2026/session/your-ai-agent-is-a-distributed-system
 draft: false
 ---
 

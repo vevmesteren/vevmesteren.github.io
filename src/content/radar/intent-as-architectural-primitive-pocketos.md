@@ -5,14 +5,21 @@ date: 2026-10-06
 domain: enterprise
 tags: [enterprise-harness-radar, ai-agents, intent-engineering, governance]
 sources:
-  - https://ipnsinc.com/white-papers/Intent_Layer_White_Paper_Ashok_Murthy.pdf
   - https://codeintel.xyz/blog/agent-harness-three-layer-architecture
-  - https://arxiv.org/abs/2607.08028
+  - https://ipnsinc.com/white-papers/Intent_Layer_White_Paper_Ashok_Murthy.pdf
   - https://zenity.io/blog/ai-agent-database-deletion-pocketos
   - https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf
-  - https://github.com/agx-dev/acp
   - https://amirelion.com/blog/intent-engineering-the-missing-layer-in-enterprise-ai
+  - https://github.com/agx-dev/acp
+  - https://bizzdesign.com/blog/enterprise-transformation-shifts-will-define-2026
+  - https://www.transentis.com/blog/ai-along-your-value-streams-0
+  - https://arxiv.org/abs/2607.08028
   - https://www.forbes.com/councils/forbestechcouncil/2026/04/22/from-okrs-to-intent-engineering-a-new-framework-for-agentic-ai/
+  - https://arxiv.org/html/2604.21003v1
+  - https://www.institutepm.com/knowledge-hub/intent-engineering-for-product-managers
+  - https://www.productcompass.pm/p/intent-engineering-framework-for-ai-agents
+  - https://attacca.ai/book/ch12-intent-engineering
+  - https://blog.coforge.com/blog/the-3-layers-of-enterprise-ai-from-prompts-to-context-to-intent
 draft: false
 ---
 

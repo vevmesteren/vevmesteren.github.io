@@ -7,10 +7,40 @@ tags: [radar, reference-models]
 sources:
   - https://www.swift.com/insights/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed
   - https://www.swift.com/insights/news/swift-accepts-community-request-extend-structured-address-migration-iso-20022-payment-messages
+  - https://www.finextra.com/newsarticle/48505/sibos-2026-iso-20022-is-the-sagrada-familia-of-the-financial-industry
+  - https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/
   - https://www.canada.ca/en/department-finance/news/2026/06/government-pre-publishes-regulations-to-prevent-fraud-and-facilitate-the-next-phase-of-consumer-driven-banking.html
+  - https://www.bankofcanada.ca/wp-content/uploads/2026/06/discussion-note-deliverables-dependencies-may-12-2026.pdf.pdf
   - https://www.payments.ca/payments-canada-outlines-recommendations-canadas-consumer-driven-banking-framework
+  - https://www.mccarthy.ca/en/insights/blogs/techlex/canadas-consumer-driven-banking-framework-takes-shape-with-draft-regulations
+  - https://gazette.gc.ca/rp-pr/p1/2026/2026-06-27/html/reg3-eng.html
+  - https://financialdataexchange.org/fdx-feed/as-ai-agents-get-involved-in-financial-data-sharing-leading-standards-body-launches-initiative-to-stay-ahead
   - https://financialdataexchange.org/agentic-ai-open-finance-technical-standards
+  - https://financialdataexchange.org/wp-content/uploads/2026/04/Call-for-Input_Agentic_AI_OpenFinance_FDX.pdf
   - https://bian.org/news-room/bian-unveils-new-service-landscape-14-0-to-accelerate-ai-ready-banking-architecture/
+  - https://bian.org/wp-content/uploads/2026/02/BIAN-v14.0-Release-Notes-v1.0_-Final-Version.pdf
+  - https://cfotech.co.uk/story/bian-updates-banking-model-with-iso-20022-ai-focus
+  - https://www.fusion5.com/nz/integration-services/blogs/bian-banking-architecture-2026
+  - https://financialit.net/news/apis/financial-data-exchange-releases-new-open-finance-standards-fdx-api-version-45
+  - https://finance.ec.europa.eu/digital-finance/framework-financial-data-access_en
+  - https://www.mofo.com/resources/insights/260430-psd3-and-the-payment-services-regulation-key-developments
+  - https://www.adyen.com/knowledge-hub/psd3
+  - https://www.machadomeyer.com.br/en/recent-publications/publications/banking-insurance-and-finance/open-finance-new-rules-expand-the-non-redirect-journey-jsr-and-strengthen-oversight-of-data-partnerships
+  - https://belvo.com/pt-br/blog/relatorio-open-finance-brasil-dados-revelam-sobre-adocao/
+  - https://www.gov.br/fazenda/pt-br/composicao/orgaos/orgaos-colegiados/crsfn/acesso-a-informacao/noticias/2026/novas-regras-reforcam-seguranca-e-ampliam-uso-do-open-finance-por-clientes-pessoas-juridicas
+  - https://frollo.com.au/media_release/australians-drive-record-open-banking-use-as-the-cdr-enters-its-next-phase
+  - https://accc.gov.au/media-release/non-bank-lenders-join-consumer-data-right-as-next-stage-commences
+  - https://fintechaustralia.org.au/community-news/open-banking-enters-its-next-phase-as-australians-opt-in-at-record-levels
+  - https://www.fsb.org/uploads/P161126.pdf
+  - https://www.bis.org/publications/cpmi-brief-11-future-financial-messaging-navigating-iso-20022-migration-journey.pdf
+  - https://bian.org/wp-content/uploads/2026/09/2025_CaseStudy_StandardBank.pdf
+  - https://ozoneapi.com/blog/global-interoperability-in-open-finance-18-months-on
+  - https://ozoneapi.com/wp-content/uploads/2026/05/Standards-Snapshots_May-2026.pdf
+  - https://mongodb.com/company/blog/innovation/composable-banking-canonical-payments-foundation-agentic-operations
+  - https://mongodb.com/company/blog/innovation/data-driven-interoperable-core-banking-bian-perspective
+  - https://backbase.com/blog/banking-semantic-layer
+  - https://tcs.com/what-we-do/industries/banking/white-paper/semantic-data-models-ai-roi-growth-bfsi
+  - https://soda.io/blog/data-contracts-template-gallery-finance
 draft: false
 ---
 

@@ -6,13 +6,19 @@ domain: banking
 tags: [agentic-banking-radar, banking, ai-agents, stablecoins]
 sources:
   - https://ca.finance.yahoo.com/news/canadian-banks-blocking-personal-ai-184035595.html
+  - https://www.theglobeandmail.com/business/article-bmo-blocks-third-party-ai-agents-rbc-muse-october-28/
+  - https://www.axios.com/2026/10/22/ai-agents-banks-unauthorized-accounts-access
   - https://ripple.com/ripple-press/ripple-reports-banner-year-approaching-900m-product-revenue-run-rate-signs-multi-solution-partnerships/
+  - https://www.bankingdive.com/news/ripple-occ-charter-bny-robinhood-partnerships-garlinghouse-alderoty/872896/
+  - https://www.finextra.com/newsarticle/48655/ripple-secures-national-bank-charter-inks-deals-with-bny-and-robinhood
   - https://newsroom.wealthsimple.com/wealthsimple-raises-425-million-at-138-billion-valuation-to-accelerate-growth
-  - https://www.fintechbrainfood.com/p/revolut-foundation-model
-  - https://www.mckinsey.com/~/media/mckinsey/industries/financial%20services/our%20insights/global%20banking%20annual%20review/global-banking-annual-review-2026-precision-with-speed_final.pdf
-  - https://ffnews.com/news/embargoed-news-backbase-puts-agentic-ai-in-customers-hands-with-an-audit-trail-a-731530a5
-  - https://fintech.global/2026/10/16/customers-bank-bets-on-palantir-to-become-ai-native
-  - https://fisglobal.com/about-us/media-room/press-release/2026/fis-launches-embedded-banking-platform
+  - https://thisweekinfintech.com/p/cohere-targets-5b-with-ottawa-s-backing-fundraises
+  - https://plaid.com/blog/foundation-models-power-plaid-intelligence-products
+  - https://plaid.com/blog/introducing-fraud-foundation-model-for-protect
+  - https://thefinancialtechnologyreport.com/plaid-introduces-new-ai-lending-models-to-improve-credit-decisions-and-reduce-risk/
+  - https://spade.com/resources/spade-launches-predictions/
+  - https://www.americanbanker.com/news/banks-are-blocking-external-ai-agents-is-this-sustainable
+  - https://www.mastercard.com/us/en/news-and-trends/press/2026/october/Mastercard-Agent-Pay-for-Machines-in-action.html
 draft: false
 ---
 

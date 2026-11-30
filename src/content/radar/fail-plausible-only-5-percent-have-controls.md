@@ -5,14 +5,21 @@ date: 2026-10-20
 domain: enterprise
 tags: [enterprise-harness-radar, ai-agents, governance, specification-engineering]
 sources:
-  - https://arxiv.org/pdf/2603.09619
-  - https://arxiv.org/html/2604.11623v2
-  - https://www.thoughtworks.com/en-us/insights/blog/generative-ai/operating-model-enterprise-ai-agent-reliability
-  - https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/documents/ey-gl-pilot-to-production-failures-09-2026.pdf
-  - https://www.pwc.com/us/en/intelligent-enterprise/scaling-the-agentic-enterprise.html
-  - https://resources.anthropic.com/hubfs/The%202026%20State%20of%20AI%20Agents%20Report.pdf
-  - https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-agent-governance-framework-gap-20260403/
-  - https://arxiv.org/pdf/2607.07721
+  - https://www.getreadyforagents.com/agentfailures/
+  - https://arxiv.org/html/2606.14589
+  - https://www.bcg.com/publications/2026/the-formula-for-agentic-ai-value
+  - https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/governance-security-across-organization
+  - https://arxiv.org/abs/2606.09182
+  - https://thepermissionlayer.com/reports/2026-q3-agent-incidents/
+  - https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf
+  - https://datatracker.ietf.org/doc/html/draft-feng-nmrg-ain-architecture-01
+  - https://www.capgemini.com/wp-content/uploads/2026/05/Capgemini_Unlocking-business-value-with-agentic-AI_POV_Craig-Suckling.pdf
+  - https://layerlens.ai/blog/ai-agent-production-failures-2026
+  - https://arxiv.org/html/2606.30546v1
+  - https://wjarr.com/sites/default/files/fulltext_pdf/WJARR-2026-2332.pdf
+  - https://www.ovaledge.com/blog/enterprise-ai-context-platform
+  - https://www-api.ibm.com/adobe/assets/urn%3Aaaid%3Aaem%3Ad34b7481-399c-4b0c-9028-f50991631109/original/as/1470_Redesign%20for%20enterprise%20AI.pdf
+  - https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing
 draft: false
 ---
 

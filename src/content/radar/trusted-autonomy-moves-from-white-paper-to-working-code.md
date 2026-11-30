@@ -7,12 +7,38 @@ tags: [agentic-banking-radar, banking]
 sources:
   - https://www.jpmorgan.com/payments/newsroom/hyundai-card-kinexys-agentic-payments
   - https://cnbc.com/2026/11/18/jpmorgan-hyundai-card-ai-agents-payments.html
+  - https://qz.com/jpmorgan-hyundai-card-ai-agents-payments-test-112326
+  - https://www.ledgerinsights.com/hyundai-card-jp-morgan-test-ai-agent-treasury-payments-on-dlt-standards-are-the-gap/
+  - https://www.jpmorgan.com/content/dam/jpm/static_sites/kinexys/documents/kinexys-trust-in-the-agentic-economy.pdf
   - https://mckinsey.de/en/industries/financial-services/our-insights/global-banking-annual-review
+  - https://live.euronext.com/en/financial-news/banks-seek-rein-soaring-ai-agent-costs-mckinsey-says
+  - https://bfsi.economictimes.indiatimes.com/articles/banks-could-recoup-ai-investment-in-10-months-but-costs-may-reach-20-of-labour-bill/135787161
+  - https://www.mckinsey.com/capabilities/quantumblack/our-insights/where-AI-agents-pay-off-a-practical-guide-to-the-economics-of-agentic-workflows
   - https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/
+  - https://theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer
+  - https://ffnews.com/open-banking
   - https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-agentic-ready-expansion.html
+  - https://www.tokenpost.com/news/technology/64053
+  - https://www.visa.com.sg/about-visa/newsroom/press-releases/visa-expands-agentic-ready-to-help-scale-trusted-ai-commerce-in-asia-pacific.html
   - https://www.ai-360.online/visa-and-mastercard-push-agent-payments-towards-merchants/
-  - https://corporates.db.com/news/detail/20261102-agentic-payments-in-wholesale-finance
+  - https://www.ledgerdrift.com/analysis/visa-mastercard-agentic-architecture-split
+  - https://www.mastercard.com/us/en/news-and-trends/stories/2026/verifiable-intent.html
+  - https://www.mastercard.com/us/en/news-and-trends/stories/2026/shopify-holiday-shopping-small-business.html
+  - https://corporates.db.com/news/detail/20261102-agentic-payments-in-wholesale-finance?language_id=1
+  - https://prnewswire.com/news-releases/deutsche-bank-and-ant-digital-technologies-release-white-paper-on-agentic-payments-in-wholesale-finance-302933156.html
+  - https://paymentexpert.com/2026/11/12/ai-agents-approve-payments-deutsche
+  - https://corporates.db.com/files/documents/publications/2026/Agentic-payments-in-wholesale-finance.pdf
   - https://gfmag.com/technology/1226_an-chart-update-banks-embrace-ai-but-lag-on-governance/
+  - https://www.reuters.com/legal/litigation/some-us-banks-tighten-ai-agent-controls-concern-about-models-escaping-safeguards-2026-11-23/
+  - https://www.artificialintelligence-news.com/news/us-banks-ai-agent-security-controls
+  - https://www.business-standard.com/finance/news/cashfree-wallet-ai-agents-payments-bill-payments-agentic-commerce-126112400451_1.html
+  - https://www.cashfree.com/cashfree-wallet/
+  - https://www.reuters.com/world/india/india-plans-ai-registry-it-looks-roll-out-agentic-payments-sources-say-2026-09-10
+  - https://sgbusinessnews.com/2026/11/25/pathfin-ai-agent-payments-trial-mas
+  - https://fintechnews.sg/142186/ai/pathfin-ai-agentic-payments-safeguards-mas/
+  - https://www.bis.org/publications/ifc-report-19-ai-readiness-central-banks.pdf
+  - https://www.bis.org/speeches/20261103-navigating-financial-stability-age-ai.pdf
+  - https://www.bis.org/speeches/20260730-agents-change.pdf
 draft: false
 ---
 

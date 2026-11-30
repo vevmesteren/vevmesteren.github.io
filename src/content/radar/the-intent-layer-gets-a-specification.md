@@ -6,15 +6,45 @@ domain: review
 tags: [radar, review]
 sources:
   - https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy
+  - https://newsroom.wealthsimple.com/wealthsimple-among-first-financial-institutions-to-bring-canadas-real-time-rail-to-market
+  - https://fintech.ca/2026/11/09/canada-real-time-rail-wealthsimple-koho-first-participants
+  - https://globenewswire.com/news-release/2026/11/09/3398119/0/en/canada-launches-the-real-time-rail-bringing-24-7-payment-infrastructure-to-the-national-economy.html
   - https://www.abe-eba.eu/wp-content/uploads/2026/10/261015-ToE_Working-Group-on-Open-Finance-Working-Group_The-Agent-Ready-Bank-v1.0.pdf
+  - https://www.abe-eba.eu/2026/06/09/supercharging-embedded-finance-with-agentic-ai
   - https://www.arnoldporter.com/en/perspectives/advisories/2026/11/occ-issues-supervisory-framework-for-bank-use-of-super-intelligence
-  - https://arxiv.org/pdf/2605.08258
-  - https://github.com/vectara/awesome-agent-failures/blob/main/docs/case-studies/langchain-a2a-47k-infinite-loop.md
-  - https://www.deloitte.com/global/en/insights/industry/technology/path-to-agentic-transformation.html
-  - https://wso2.com/api-platform/learn/agentic-enterprise-roadmap/
-  - https://www.bain.com/insights/from-roadmap-to-reality-phasing-agentic-ai-into-production
-  - https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/rethinking-enterprise-architecture-for-the-agentic-era
+  - https://www.mofo.com/resources/insights/261113-occ-issues-supervisory-framework
+  - https://bain.com/insights/what-it-takes-to-build-the-ai-native-modern-bank
+  - https://backbase.com/blog/ai-native-banking-operating-system
+  - https://deloitte.com/us/en/insights/industry/financial-services/financial-services-industry-predictions/2026/ai-native-products-institutional-banking.html
+  - https://thelogic.co/news/national-bank-ceo-ai/
+  - https://financialpost.com/finance/banking/scotiabank-accelerates-ai-use-boost-productivity-manage-risks
   - https://www.linkedin.com/pulse/we-keep-using-word-intent-i-dont-think-means-maya-dotan-phd-kh2if/
+  - https://x.com/vigstar1/status/2116973323460735200
+  - https://fidoalliance.org/building-the-trust-layer-for-agentic-payments-with-ap2-and-verifiable-intent/
+  - https://developer.visa.com/docs/visa-intelligent-commerce/concepts
+  - https://www.emvco.com/news-publications/emvco-requests-feedback-on-framework-for-secure-interoperable-and-scalable-card-based-agentic-payments/
+  - https://www.adyen.com/knowledge-hub/agentic-foundations-solving-the-trust-paradox
+  - https://techround.co.uk/news/agentic-commerce-unwanted-shoppers/
+  - https://wersm.com/american-express-ai-agents-prove-shopping-intent
+  - https://thepaypers.com/fraud-and-fincrime/interviews/money2020-trulioo-mastercard-interview-agentic-commerce-has-a-trust-problem-not-a-tech-problem
+  - https://www.mastercard.com/global/en/news-and-trends/stories/2026/verifiable-intent.html
+  - https://www.americanexpress.com/en-us/company/agentic-commerce/
+  - https://verifi.review.visa.com/compelling-evidence-ce30.html
+  - https://blog.cloudflare.com/trusted-agent-delegation/
+  - https://www.experianplc.com/newsroom/press-releases/2026/experian-announces-agent-trust-to-power-trusted-ai-driven-commer
+  - https://worldpay.com/en/insights/articles/agentic-commerce-liability-is-still-being-written
+  - https://developer.visa.com/docs/visa-intelligent-commerce/workflows
+  - https://www.visa.com/en-us/personal/security/zero-liability-policy
+  - https://corporate.visa.com/en/solutions/visa-protect/insights/3d-secure.html
+  - https://www.ecfr.gov/current/title-12/section-1026.12
+  - https://www.ecfr.gov/current/title-12/part-1005/section-1005.2
+  - https://consumerbankers.com/wp-content/uploads/2026/01/CBA-Agentic-Symposium-White-Paper-2026-01v2.pdf
+  - https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22936.html
+  - https://www.linkedin.com/pulse/intent-toll-booth-nikil-konduru-qycfe
+  - https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261105~6495a0df6f.en.html
+  - https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261110~9422461bad.en.html
+  - https://www.banque-france.fr/en/governors-interventions/safeguarding-trust-and-monetary-sovereignty-digital-payments-era
+  - https://www.mas.gov.sg/news/media-releases/2026/mas-and-deutsche-bundesbank-advance-cross-border-digital-asset-settlement-connectivity
 draft: false
 ---
 

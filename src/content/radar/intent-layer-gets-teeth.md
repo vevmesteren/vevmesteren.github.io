@@ -5,14 +5,18 @@ date: 2026-11-10
 domain: enterprise
 tags: [enterprise-harness-radar, ai-agents, governance]
 sources:
-  - https://blog.coforge.com/blog/the-3-layers-of-enterprise-ai-from-prompts-to-context-to-intent
-  - https://www.forbes.com/councils/forbestechcouncil/2026/04/22/from-okrs-to-intent-engineering-a-new-framework-for-agentic-ai
-  - https://www.schellman.com/hubfs/Research-Report-2026-State-of-AI-Governance.pdf
+  - https://www.capgemini.com/insights/expert-perspectives/from-identity-governance-to-intent-governance/
+  - https://www.inteqgroup.com/blog/keeping-ai-agents-aligned-business-intent
+  - https://jonathangardner.io/goal-translation-infrastructure-encoding-what-your-organization-actually-wants/
+  - https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261102e3a1.pdf
+  - https://www.cyera.io/research/cyera-ai-threat-analysis-2026
+  - https://www.reuters.com/technology/artificial-intelligence/ibm-emea-ai-governance-survey-2026/
+  - https://www.arxiv.org/abs/2609.14440
+  - https://arxiv.org/abs/2607.21783
   - https://aigovernance.com/news/ibms-third-party-agent-governance-guide-sets-an-enterprise-control-baseline
   - https://aigovernance.com/news/microsofts-50-million-agent-scale-exposes-the-vendor-control-vs-enterprise-accountability-gap
   - https://agentgovernancereview.com/posts/agentic-ai-failures-and-post-mortems-in-production
   - https://medium.com/system-design-mastery-series/production-postmortems-3-the-agent-that-got-worse-the-longer-it-ran-1b9ffa830beb
-  - https://www.dataiku.com/blog/ai-agent-governance-guide
 draft: false
 ---
 

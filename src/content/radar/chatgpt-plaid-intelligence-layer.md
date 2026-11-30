@@ -12,7 +12,6 @@ sources:
   - https://www.payments.ca/systems-services/payment-systems/real-time-rail-payment-system
   - https://www.vanharen.net/news/bian-certification-updaten-2026/
   - https://harmelin.com/media-magnified/retail-banking-q3-trends-2026
-  - https://www.backbase.com/press/backbase-launches-the-ai-native-banking-os-a-new-category-for-agentic-banking
 draft: false
 ---
 

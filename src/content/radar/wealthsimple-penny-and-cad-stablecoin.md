@@ -6,13 +6,19 @@ domain: banking
 tags: [agentic-banking-radar, banking, ai-agents, open-banking]
 sources:
   - https://newsroom.wealthsimple.com/wealthsimple-announces-ai-assistant-penny-and-11-more-releases-at-wealthsimple-presents-something-good-is-going-to-happen
+  - https://www.ctvnews.ca/business/article/wealthsimple-launches-ai-banking-assistant-that-can-help-move-money-place-trades/
+  - https://www.wealthsimple.com/en-ca/legal/disclaimers/cadd-information-and-risk-statement
   - https://newswire.ca/news-releases/bmo-using-agentic-ai-to-help-credit-card-clients-get-faster-answers-and-resolutions-809361975.html
+  - https://usnewsroom.bmo.com/2026-10-06-BMO-Earns-Top-Recognition-for-Responsible-AI-Leadership-in-Global-Banking
   - https://www.advisor.ca/industry-news/regulation/boc-launches-open-banking-consultation/
-  - https://www.theglobeandmail.com/business/article-bmo-blocks-third-party-ai-agents-rbc-muse-october-28/
-  - https://ca.finance.yahoo.com/news/canadian-banks-blocking-personal-ai-184035595.html
-  - https://newsroom.wealthsimple.com/wealthsimple-raises-425-million-at-138-billion-valuation-to-accelerate-growth
-  - https://www.axios.com/2026/10/22/ai-agents-banks-unauthorized-accounts-access
-  - https://ripple.com/ripple-press/ripple-reports-banner-year-approaching-900m-product-revenue-run-rate-signs-multi-solution-partnerships/
+  - https://www.investmentexecutive.com/news/regulation/boc-launches-open-banking-consultation/
+  - https://www.openbankingexpo.com/news/bank-of-canada-sets-out-accreditation-requirements-for-consumer-driven-banking-participants
+  - https://competition-bureau.canada.ca/en/how-we-foster-competition/regulatory-adviceinterventions-competition-bureau/consultation-draft-consumer-driven-banking-regulations
+  - https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/page-27.html
+  - https://www.bain.com/insights/what-it-takes-to-build-the-ai-native-modern-bank
+  - https://www.theblock.co/news/defi/2026-11-09-zama-spin-off-raycash-launches-confidential-stablecoin-payments-private-yield-ethereum-435909
+  - https://www.hunton.com/insights/legal/major-banks-move-to-block-or-limit-customer-directed-ai-agents
+  - https://thepaypers.com/fintech/news/rex-africa-launches-ai-native-bank-with-agent-rex-atlas-in-nigeria
 draft: false
 ---
 

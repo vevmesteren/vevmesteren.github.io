@@ -6,13 +6,24 @@ domain: banking
 tags: [agentic-banking-radar, banking, ai-agents, know-your-agent]
 sources:
   - https://www.businesswire.com/news/home/20260909003891/en/Ant-International-Mastercard-and-Visa-Initiate-Collaboration-on-Know-Your-Agent-Interoperability-to-Scale-Agentic-Commerce
+  - https://astraea.law/insights/know-your-agent-kya-compliance-standard
+  - https://www.elibrary.imf.org/view/journals/068/2026/004/article-A001-en.xml
   - https://www.pymnts.com/news/artificial-intelligence/2026/ant-international-unveils-100-products-to-drive-agentic-financial-operations
+  - https://origin-zh9p7m-www.afp.com/en/agency/inside-afp/external-press-releases/ant-international-launches-industrys-first-full-stack-ai
+  - https://www.prnewswire.com/apac/news-releases/ant-international-launches-industrys-first-full-stack-ai-native-solutions-for-payment-account-fx-treasury-and-growth-operations-for-global-businesses-302883018.html
   - https://fintechnews.one/article/chime-buys-stride-bank-for-590m-to-own-its-own-charter
+  - https://financexmagazine.com/post/chime-buys-its-own-bank-partner-in-590m-stride-deal
+  - https://embers.news/article/chime-buys-stride-for-590m-to-secure-direct-bank-charter-60551
   - https://globalfintechseries.com/banking/national-bank-of-canada-partners-with-sardine-to-strengthen-digital-banking-security-and-fraud-operations-efficiency/
+  - https://pivotnews.ai/security/national-bank-of-canada-taps-sardine-for-digital-security
   - https://ffnews.com/news/embargoed-mastercard-and-backbase-partner-to-move-agentic-banking-into-productio-f9a9d3c4
+  - https://www.hubbis.com/news/backbase-acquires-kasisto-leading-the-industry-shift-to-agentic-banking
   - https://en.cryptonomist.ch/2026/09/17/stablecoin-infrastructure-column
   - https://clearingpost.com/insights/canada-s-real-time-rail-by-law-takes-effect-as-payments-canada-confirms-q4-2026
-  - https://www.elibrary.imf.org/view/journals/068/2026/004/article-A001-en.xml
+  - https://www.ey.com/en_ca/insights/banking-capital-markets/real-time-rail-canada-unlocking-value
+  - https://ncfacanada.org/?s=Banking+And+Credit
+  - https://www.morningstar.com/news/pr-newswire/20260825aq33047/google-cloud-launches-gemini-enterprise-for-financial-services
+  - https://www.fintechfutures.com/embedded-finance/the-rise-of-embedded-financial-infrastructure-why-2026-marks-a-structural-market-shift
 draft: false
 ---
 

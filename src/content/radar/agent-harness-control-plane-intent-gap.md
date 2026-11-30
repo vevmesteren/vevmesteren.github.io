@@ -8,11 +8,26 @@ sources:
   - https://medium.com/@adnanmasood/agent-harness-engineering-the-rise-of-the-ai-control-plane-938ead884b1d
   - https://jonathangardner.io/the-intent-gap-why-your-ai-agents-are-optimizing-for-the-wrong-thing
   - https://arxiv.org/pdf/2603.09619
-  - https://www.cio.com/article/4136798/the-agentic-enterprise-why-value-streams-and-capability-maps-are-your-new-governance-control-plane.html
-  - https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/strategy/documents/ey-gl-how-agentic-ai-can-help-unlock-enterprise-value-at-scale-08-2026.pdf
-  - https://www.bain.com/insights/how-to-architect-for-agentic-ai/
   - https://www.microsoft.com/en-us/security/blog/2026/07/16/least-privilege-for-ai-agents-identity-access-and-tool-binding
+  - https://www.cio.com/article/4136798/the-agentic-enterprise-why-value-streams-and-capability-maps-are-your-new-governance-control-plane.html
+  - https://www.economist.com/leaders/2025/09/25/how-to-stop-ais-lethal-trifecta
   - https://www.sophos.com/en-us/blog/inside-the-lethal-trifecta-blast-radius-reduction-in-ai-agent-deployments
+  - https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-agent-lethal-trifecta-capability-securi
+  - https://readsignal.io/article/agentic-ai-demo-to-deployment-what-broke
+  - https://marklaursen.com/blog/18-months-production-ai-agents-lessons
+  - https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/strategy/documents/ey-gl-how-agentic-ai-can-help-unlock-enterprise-value-at-scale-08-2026.pdf
+  - https://www.bain.com/insights/how-to-architect-for-agentic-ai
+  - https://blog.open-metadata.org/the-enterprise-ai-moat-isnt-the-model-81f8f669e8d3
+  - https://www.businesswire.com/news/home/20260506556902/en/Atlassian-Opens-Up-Its-Teamwork-Graph-to-Power-Agentic-Work-Across-the-Enterprise
+  - https://techcommunity.microsoft.com/blog/linuxandopensourceblog/governing-ai-agents-against-every-owasp-agentic-risk-a-deep-dive-with-the-agent-/4523749
+  - https://arxiv.org/html/2601.13671v1
+  - https://jacar.es/en/lessons-from-agents-in-production-in-2025-summary-for-2026
+  - https://twistag.com/thinking/why-ai-agents-fail-in-production
+  - https://www.truefoundry.com/blog/etclovg-agent-harness-reliability-gateway
+  - https://forbes.com/councils/forbestechcouncil/2026/04/22/from-okrs-to-intent-engineering-a-new-framework-for-agentic-ai
+  - https://www.bcg.com/assets/2026/executive-perspectives-applied-ai-with-agentic-enterprise-operations.pdf
+  - https://www.kore.ai/blog/what-is-ai-agent-interoperability
+  - https://getperspective.ai/blog/klarna-ai-customer-service-replacing-700-agents-conversational-ai-case-study
 draft: false
 ---
 
