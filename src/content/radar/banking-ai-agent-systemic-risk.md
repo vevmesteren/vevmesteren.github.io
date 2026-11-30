@@ -5,12 +5,14 @@ date: 2026-11-30
 domain: banking
 tags: [agentic-banking-radar, banking, regulation, ai-agents, systemic-risk]
 sources:
-  - https://www.bankofengland.co.uk/financial-stability-report-2024/november-2024
-  - https://www.fca.org.uk/publications/agentic-ai-financial-services
-  - https://www.oliverwyman.com/our-expertise/insights/2024/nov/ai-deposits-program-trading.html
-  - https://www.bmo.com/news/articles/2024/11/bmo-ai-agent-assist
-  - https://www.scotiabank.com/commercial-navigator
-  - https://www.bbva.com/en/the-frame-bbvas-framework-for-governing-ai-agents
+  - https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026
+  - https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai
+  - https://www.oliverwyman.com/our-expertise/insights/2026/nov/how-personal-ai-agents-could-reshape-banking.html
+  - https://www.curinos.com/insights/curinos-perspective-ai-agents-reshape-competition-bank-deposits
+  - https://newsroom.bmo.com/2026-11-06-BMO-Using-Agentic-AI-to-Help-Credit-Card-Clients-Get-Faster-Answers-and-Resolutions
+  - https://www.beri.net/article/scotiabank-commercial-navigator-ai-agents-financial-statement-analysis-credit-administration-scotia-intelligence-commercial-banking
+  - https://www.bbva.com/en/innovation/bbva-creates-a-model-to-scale-ai-across-the-group-and-drive-its-customer-centric-transformation/
+  - https://www.pwc.com/gx/en/1/issues/tech-data-ai/ai-native-bank-of-the-future.html
 ---
 
 The Bank of England's Financial Policy Committee formally discussed the financial stability implications of agentic AI in its November Financial Stability Report, published November 26. The committee warned that autonomous AI systems could accelerate deposit and investment movements, potentially reducing the time available for institutions and regulators to respond to liquidity pressures. It also flagged a new class of risk: self-reinforcing interactions between agents across firms that could produce destabilizing collective outcomes even when each individual agent operates within its intended bounds.
