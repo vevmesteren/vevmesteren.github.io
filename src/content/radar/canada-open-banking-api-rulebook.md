@@ -1,6 +1,6 @@
 ---
 title: "Canada's Open Banking Gets Its API Rulebook"
-description: "FDX becomes Canada's technical standards body for consumer-driven banking, platform engineering formalizes Agent Experience (AX), and the authorization layer emerges as the runtime control plane for AI agents."
+description: "FDX becomes Canada's open banking standards body, platform engineering formalizes Agent Experience (AX), and authorization emerges as the runtime control plane for AI agents."
 date: 2026-12-01
 domain: architecture
 tags: [architecture-radar, open-banking, ai-agents, platform-engineering, authorization]

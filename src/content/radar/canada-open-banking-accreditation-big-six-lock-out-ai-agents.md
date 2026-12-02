@@ -1,6 +1,6 @@
 ---
 title: "Canada's Open Banking Accreditation Window Closes as Big Six Banks Lock Out AI Agents"
-description: "Bank of Canada releases draft accreditation guidelines with a December 8 deadline, Big Six banks coordinate on blocking credential-based agent access, and FDX agent identity standards enter formal development."
+description: "Bank of Canada accreditation guidelines close December 8, Big Six banks block credential-based agent login, and FDX agent identity standards enter formal development."
 date: 2026-12-01
 domain: reference-models
 tags: [reference-models-radar, open-banking, ai-agents, accreditation, fapi]
