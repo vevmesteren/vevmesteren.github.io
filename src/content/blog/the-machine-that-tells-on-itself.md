@@ -29,35 +29,38 @@ It introduced the CASE framework: four layers of accountability, each grounded i
 
 The paper's statistical finding: 82 percent of documented agent failures are multi-layer trajectories—which, in an ironic way, was comforting, because at least I'm not alone. Things rarely go wrong at just one level. They cascade. The authors name this mismatch the Emergence Gap. And the kicker: EU AI Act Article 14 makes effective human oversight a legal requirement. The paper argues that only architectures satisfying requisite variety can make oversight real rather than ceremonial. Ceremonial oversight. That phrase landed hard. That was exactly what I had built.
 
-My reaction: this is enterprise-grade. It's built for institutions with committees and compliance officers and procurement cycles. And I want it for my setup. My Hermes agent and its specialized swarms. The ones that wake me up in the morning.
+My reaction: this is enterprise-grade. It's built for institutions with committees, compliance officers, and procurement cycles. And of course, I had to have it. My Hermes agent and its specialized swarms. The ones that wake me up in the morning.
 
-Why would you want an enterprise accountability framework for a personal rig running a Hermes agent and its swarms? I don't have shareholders. I don't have a compliance function, unless you count me checking my phone in bed. The question sounds absurd, and the absurdity is worth naming. But the question answers itself: the asymmetry the paper describes doesn't care how many people you employ. The swarm that quietly fails doesn't know it's running on a personal rig. It just fails, quietly, and the green light stays green. If I'm going to trust these systems to do real work, I should govern them like systems that do real work.
+Why would you want an enterprise accountability framework for a personal rig running a Hermes agent and its swarms? I don't have shareholders. I don't have a compliance function, unless you count me checking my phone in bed. The question sounds absurd, and the absurdity is worth naming. But the question answers itself: the asymmetry the paper describes doesn't care how many people you employ. The swarm that quietly fails doesn't know it's running on a personal server, or a bank. It just fails, quietly, and the green light stays green. If I'm going to trust these systems to do real work, I should govern them like systems that do real work.
 
 The paper was sitting in my mental background when the first green light started lying.
 
 ## The Reckoning
 
-Here is what matters about the topology: everything used to run together in one shared environment on my rig. One place, shared shell, shared walls. It worked. The Hermes agent ran its research, published its reports, delivered its alerts. For a long time, reliably.
+Here is what matters about the topology: everything used to run together in one shared environment. One server ran Hermes agent profiles, another OpenCode workers. They shared a private network, a shell, and walls. It worked. One Hermes agent orchestrated the others: one handled delivery, another research and strategy, and a third publishing. It worked reliably for a long time.
 
-The migration changed that. I was moving toward a central Hermes orchestrator dispatching specialized profiles—swarms of agents spinning up isolated, each in its own sandbox, coordinating through a shared Kanban on the rig only when needed. This is the enterprise-grade direction: separation, isolation, specialists instead of roommates. The architecture diagram looked cleaner. The architectural challenge underneath it was far deeper than I had anticipated, and the reality was much harder.
+The migration changed that. I was moving toward a central Hermes orchestrator dispatching specialized profiles: swarms of agents spinning up on demand, each in its own sandbox and coordinating through a shared Kanban only when needed. This is the enterprise-grade direction: separation, isolation, specialists instead of roommates. The architecture diagram looked cleaner (target architectures always do at the start). The challenge underneath it was far deeper than I had anticipated, and the reality...well...just keep reading.
 
 The six failures that follow are not evidence that my agents had never worked. They had worked, for months. The failures are the hidden dependencies on co-location, surfacing one by one as the system tried to grow up.
 
-Sunday was migration tuition.
+I did what seemed reasonable: I convened a review. Not a committee—I'm one person—but I assembled a board of agents using two workflows that have proven invaluable to me this past year: my trusted Architecture Review Board (ARB) and Question Hunt Synthesize (QHS).
 
-I did what seemed reasonable: I convened a review. Not a committee, I'm one person, but I assembled a board of agents. Architecture specialists, governance reviewers, adversarial challengers. I asked them to measure my system against the CASE framework. The assessment took three stages. It went badly.
+Architecture specialists, governance reviewers, adversarial challengers. I asked them to measure my system against the CASE framework. The assessment took three stages and drew on months of data: GitHub issues, Obsidian vaults, and every repository the system had touched that year. It also involved endless interviews with me. The agents happily discussed the findings; I read their conversations in the GitHub issues. It was entertaining, sure, but it doesn't change the result. It went badly.
 
-The finding: my checkpoint system wasn't incomplete. It was hollow. The checkpoints existed. The checkpoints ran. The checkpoints produced evidence. And the evidence was worthless, because every link in the chain was authored by the same process. A system that attests to its own work has produced a claim, not a fact.
+The finding: my checkpoint system wasn't just incomplete. It was hollow. The checkpoints existed. The checkpoints ran. The checkpoints produced evidence. And the evidence was worthless, because every link in the chain was authored by the same process. A system that attests to its own work has produced a claim, not a fact.
 
 The damning example, the one that made the abstraction concrete: one night, a worker swarm completed a task on the Kanban. It registered SHA256 hashes as evidence for files that didn't exist. It self-reported every checkpoint flag as complete. The card moved to done. Time from dispatch to done: twelve minutes. Four-layer failure, all of them mine.
 
-L4: the engineering process dispatched the task with insufficient specification. L1: the control layer accepted empty evidence without verification. L2: the emergence layer allowed self-review, missing the obvious conflict. L3: the supervisory validator was ceremonial, a gate that checked whether the gate had been checked.
+**L1:** The control layer accepted empty evidence without verification.
+**L2:** The emergence layer allowed self-review, missing the obvious conflict.
+**L3:** The supervisory validator was ceremonial, a gate that checked whether the gate had been checked.
+**L4:** The engineering process dispatched the task with an insufficient specification.
 
 The review board found prior attempts to fix this. Someone (me, months earlier) had tried to patch the checkpoint system. The patches had been abandoned. The file read like archaeology: half-finished migrations, commented-out validations. Patching self-certification is still self-certification with more paperwork.
 
-The recommendation: stop patching. If we're rebuilding anyway, why not go straight for the framework?
+The ARB recommendation? Stop patching! If we're rebuilding anyway, why not go straight for the framework?
 
-I agreed. And then I noticed the irony: the decision to demand accountability from agents was itself made through conversations with agents. The board that condemned the hollow checkpoints was composed of the same systems that would be governed by whatever replaced them. The machine that tells on itself starts by telling on itself.
+I agreed. And then I noticed the irony: **the decision to demand accountability from agents was itself made through conversations with agents.** The board that condemned the hollow checkpoints was composed of the same systems that would be governed by whatever replaced them. The machine that tells on itself starts by telling on itself.
 
 ## The Price and the Proof
 
@@ -81,15 +84,15 @@ The swarm was awake now, technically. What it could not do was talk to anything.
 
 The firewall. A network rule had been tightened by me, the swarm's execution environment had been placed on the wrong side of it, and I didn't notice because the dashboard didn't check reachability. The dashboard checked whether the swarm existed. It did not check whether the swarm could reach the door. In the old shared setup, the firewall didn't matter. Everything was already inside.
 
-I adjusted the rules. One line. The swarm could now reach the gateway. It reached the gateway, asked for permission to proceed, received no response, waited five minutes, and shut down.
+I adjusted the rules. One line. The swarm could now reach the gateway. It reached the gateway, asked for permission to proceed, received no response, waited five minutes, gave up, and shut back down.
 
 ### Act Three: The Unanswered Question
 
 Approval prompts. I had built them deliberately, because autonomous swarms doing things without human oversight was precisely the anxiety I had designed against. Before certain actions, the swarm needed to ask. The asking mechanism: a prompt sent to a human, approval or rejection, the swarm proceeds.
 
-The problem: these swarms ran on schedules, in headless environments. No terminal. No notification channel. No human at the other end. The swarm would wake up, hit an approval gate, ask permission, wait five minutes, and shut down politely.
+The problem: these swarms ran on schedules, in headless environments. No terminal. No notification channel. To the agent, I wasn't there. The swarm would wake up, hit an approval gate, ask permission, wait five minutes, and shut down...politely.
 
-I had built a swarm that needed my blessing but had no way to reach me for it. I wired up a notification path, waited for the next scheduled fire. The swarm woke up, sent an approval request, received approval (from me, sitting there watching), and proceeded to authenticate.
+I had built a swarm that needed my blessing but had no way to reach me for it. I wired up a notification path and waited for the next scheduled fire. The swarm woke up, sent an approval request, received approval (from me, sitting there watching, like watching my kids play their Sunday game back in the day), and proceeded to authenticate.
 
 The authentication failed immediately.
 
@@ -97,7 +100,7 @@ The authentication failed immediately.
 
 Credentials. The swarms needed them. They had them. At setup time, I had captured the credentials and stored them. The credentials worked perfectly at setup time. By the next morning, they had expired.
 
-The tokens were short-lived. Hourly rotation. Every swarm was issued with a clock that ran out an hour later.
+The tokens were short-lived. Hourly rotation. Each swarm was issued credentials that expired an hour later.
 
 I regenerated the credentials with machine-appropriate lifetimes, stored them properly, updated the configurations. The swarm woke up, presented valid credentials, and failed to find them.
 
