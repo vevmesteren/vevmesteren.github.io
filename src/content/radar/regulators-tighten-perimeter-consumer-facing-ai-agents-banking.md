@@ -1,6 +1,6 @@
 ---
 title: "Regulators Tighten the Perimeter Around Consumer-Facing AI Agents in Banking"
-description: "NY DFS, the US Senate, and the UK FCA all moved on consumer-facing agentic AI in financial services, Canada's Real-Time Rail went live with mandatory fraud controls, and National Bank of Canada embedded Wise's cross-border rails."
+description: "NY DFS, the US Senate, and the UK FCA moved on consumer-facing agentic AI; Canada's Real-Time Rail went live; NBC embedded Wise's cross-border rails."
 date: 2026-12-07
 domain: banking
 tags: [banking-radar, ai-agents, regulation, open-banking, real-time-payments]
