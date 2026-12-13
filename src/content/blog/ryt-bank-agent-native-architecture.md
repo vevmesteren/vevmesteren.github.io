@@ -23,7 +23,7 @@ sources:
 
 In August 2025, after [three years and four months of building](https://www.skrine.com/insights/alerts/april-2022/bank-negara-malaysia-announces-successful-applications), Malaysia's Ryt Bank (YTL Digital Bank Berhad) went live as the country's first AI-native digital bank. The launch itself is not the story — digital banks launch every year. The story is what Ryt Bank replaced: the graphical interface. Ryt Bank is the first licensed digital bank to receive central bank clearance to make an LLM-driven agentic framework its primary user interface. Not a chatbot bolted onto an app. The model is the app.
 
-A customer opens the bank by typing or speaking. A reasoning cycle interprets the intent, extracts the financial parameters — payee, amount, source account — executes the transaction through the core banking system, and answers in plain language: "Done! Your Astro bill has been paid from your account." Real money, moving through a reasoning loop, under a regulator's sign-off. That is a first proof point the industry has been waiting for.
+A customer opens the bank by typing or speaking. A reasoning cycle interprets the intent, extracts the financial parameters — payee, amount, source account — executes the transaction through the core banking system, and answers in plain language: "Done! Your Astro bill has been paid from your account." Real money, moving through a reasoning loop, under a regulator's sign-off. That is a first proof point the industry has been waiting for — and one that [our agentic banking radar first surfaced in September 2026](/radar/osfi-governs-agentic-ai-as-charter-consolidation-accelerates/), alongside the same convergence pattern now playing out across three continents.
 
 Ryt Bank operates on a four-layer stack:
 
