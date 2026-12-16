@@ -6,6 +6,7 @@ import PostLayout from '../../components/PostLayout.astro';
 import ExplainSelection from '../../components/ExplainSelection.astro';
 import CodeExplain from '../../components/CodeExplain.astro';
 import ReadNext from '../../components/ReadNext.astro';
+import DiagramZoom from '../../components/DiagramZoom.astro';
 import Quiz from '../../components/Quiz.astro';
 import { getPosts, kindOf, readingTime } from '../../lib/posts';
 
@@ -32,6 +33,7 @@ const ogImage = `${base}/og-image/blog/${post.id}.png`;
 	<PostLayout takeaways={post.data.takeaways}>
 		<Content />
 	</PostLayout>
+	<DiagramZoom />
 	<CodeExplain />
 	<ExplainSelection />
 	{ai.quiz && <Quiz />}

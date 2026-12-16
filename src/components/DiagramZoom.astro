@@ -1,0 +1,184 @@
+---
+// Click-to-zoom lightbox for Mermaid diagrams inside .prose bodies.
+// Scope: any .mermaid (or diagram figure) rendered in the post body.
+---
+
+<style is:global>
+	.prose .mermaid { cursor: zoom-in; position: relative; }
+	.prose .mermaid::after {
+		content: 'Click to zoom';
+		position: absolute; top: 8px; right: 8px;
+		font: 400 11px/1 var(--font-mono, monospace);
+		color: var(--muted, #888);
+		background: var(--paper, #fff);
+		border: 1px solid var(--hairline, #ddd);
+		padding: 5px 8px;
+		opacity: 0;
+		transition: opacity 0.15s;
+		pointer-events: none;
+	}
+	.prose .mermaid:hover::after { opacity: 1; }
+
+	.dz-overlay {
+		position: fixed; inset: 0; z-index: 999;
+		background: rgba(15, 23, 42, 0.88);
+		display: none;
+		align-items: center; justify-content: center;
+		cursor: grab;
+		overscroll-behavior: contain;
+	}
+	.dz-overlay.open { display: flex; }
+	.dz-overlay.dragging { cursor: grabbing; }
+	.dz-stage {
+		max-width: 94vw; max-height: 94vh;
+		overflow: auto;
+		background: var(--paper, #fff);
+		border: 1px solid var(--hairline, #ccc);
+		padding: 24px;
+		box-shadow: 0 24px 80px rgba(0, 0, 0, 0.5);
+	}
+	.dz-stage svg { width: 100%; height: auto; max-height: none; }
+	.dz-toolbar {
+		position: fixed; top: 16px; right: 16px;
+		display: flex; gap: 8px; align-items: center;
+		font: 400 12px/1 var(--font-mono, monospace);
+		color: #fff;
+	}
+	.dz-toolbar .dz-zoomlevel { min-width: 48px; text-align: center; opacity: 0.7; }
+	.dz-toolbar button {
+		font: 400 14px/1 var(--font-mono, monospace);
+		color: #fff; background: transparent;
+		border: 1px solid rgba(255, 255, 255, 0.4);
+		padding: 8px 12px; cursor: pointer;
+	}
+	.dz-toolbar button:hover { background: rgba(255, 255, 255, 0.15); }
+	.dz-hint {
+		position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+		font: 400 12px/1 var(--font-mono, monospace);
+		color: rgba(255, 255, 255, 0.6);
+		pointer-events: none;
+	}
+</style>
+
+<div class="dz-overlay" id="dz-overlay" role="dialog" aria-modal="true" aria-label="Zoomed diagram">
+	<div class="dz-toolbar">
+		<button type="button" data-dz="out">&minus;</button>
+		<span class="dz-zoomlevel" id="dz-zoomlevel">100%</span>
+		<button type="button" data-dz="in">+</button>
+		<button type="button" data-dz="reset">Reset</button>
+		<button type="button" data-dz="close">Close</button>
+	</div>
+	<div class="dz-stage" id="dz-stage"></div>
+	<p class="dz-hint">Scroll to zoom &middot; drag to pan &middot; ESC to close</p>
+</div>
+
+<script>
+	type Vec = { x: number; y: number };
+
+	function initDiagramZoom() {
+		const diagrams = document.querySelectorAll<HTMLElement>('.prose .mermaid');
+		if (!diagrams.length) return;
+
+		const overlay = document.getElementById('dz-overlay');
+		const stage = document.getElementById('dz-stage');
+		if (!overlay || !stage) return;
+		const zoomLabel = document.getElementById('dz-zoomlevel');
+
+		let scale = 1;
+		let origin: Vec = { x: 0, y: 0 };
+		let active: HTMLElement | null = null;
+		let dragStart: (Vec & { scrollLeft: number; scrollTop: number }) | null = null;
+
+		function apply() {
+			if (!active) return;
+			const svg = stage.querySelector('svg');
+			if (!svg) return;
+			// Scale the SVG around its center; the stage scrolls for panning.
+			svg.style.transform = `scale(${scale})`;
+			svg.style.transformOrigin = 'center center';
+			svg.style.width = `${Math.round(svg.clientWidth * (scale > 1 ? 1 : 1))}px`;
+			if (zoomLabel) zoomLabel.textContent = `${Math.round(scale * 100)}%`;
+		}
+
+		function open(el: HTMLElement) {
+			active = el;
+			stage.innerHTML = el.innerHTML;
+			scale = 1;
+			stage.scrollTo({ top: 0, left: 0 });
+			const svg = stage.querySelector('svg');
+			if (svg) {
+				// Give the clone a generous base width so zooming has resolution to work with.
+				svg.removeAttribute('style');
+				svg.setAttribute('width', '1600');
+				svg.style.maxWidth = 'none';
+				svg.style.height = 'auto';
+			}
+			apply();
+			overlay.classList.add('open');
+			document.body.style.overflow = 'hidden';
+		}
+
+		function close() {
+			overlay.classList.remove('open');
+			document.body.style.overflow = '';
+			stage.innerHTML = '';
+			active = null;
+		}
+
+		diagrams.forEach((el) => {
+			el.addEventListener('click', (e) => {
+				e.preventDefault();
+				open(el);
+			});
+		});
+
+		overlay.addEventListener('click', (e) => {
+			if (e.target === overlay || (e.target as HTMLElement).dataset?.dz === 'close') close();
+		});
+
+		overlay.querySelectorAll<HTMLButtonElement>('[data-dz]').forEach((btn) => {
+			btn.addEventListener('click', (e) => {
+				e.stopPropagation();
+				const a = btn.dataset.dz;
+				if (a === 'in') { scale = Math.min(5, scale * 1.25); apply(); }
+				else if (a === 'out') { scale = Math.max(0.4, scale / 1.25); apply(); }
+				else if (a === 'reset') { scale = 1; apply(); stage.scrollTo({ top: 0, left: 0 }); }
+				else if (a === 'close') close();
+			});
+		});
+
+		// Wheel: zoom (with ctrl or always, since the stage handles its own scroll when zoomed out).
+		stage.addEventListener('wheel', (e) => {
+			if (!e.ctrlKey && scale <= 1) return; // let normal scroll work at 100%
+			e.preventDefault();
+			scale = Math.min(5, Math.max(0.4, scale * (e.deltaY < 0 ? 1.12 : 0.89)));
+			apply();
+		}, { passive: false });
+
+		// Drag to pan.
+		stage.addEventListener('pointerdown', (e) => {
+			if (scale <= 1) return;
+			dragStart = { x: e.clientX, y: e.clientY, scrollLeft: stage.scrollLeft, scrollTop: stage.scrollTop };
+			overlay.classList.add('dragging');
+			stage.setPointerCapture(e.pointerId);
+		});
+		stage.addEventListener('pointermove', (e) => {
+			if (!dragStart) return;
+			stage.scrollLeft = dragStart.scrollLeft - (e.clientX - dragStart.x);
+			stage.scrollTop = dragStart.scrollTop - (e.clientY - dragStart.y);
+		});
+		const endDrag = () => { dragStart = null; overlay.classList.remove('dragging'); };
+		stage.addEventListener('pointerup', endDrag);
+		stage.addEventListener('pointercancel', endDrag);
+
+		document.addEventListener('keydown', (e) => {
+			if (!overlay.classList.contains('open')) return;
+			if (e.key === 'Escape') close();
+			else if (e.key === '+' || e.key === '=') { scale = Math.min(5, scale * 1.25); apply(); }
+			else if (e.key === '-') { scale = Math.max(0.4, scale / 1.25); apply(); }
+		});
+	}
+
+	if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initDiagramZoom);
+	else initDiagramZoom();
+</script>
