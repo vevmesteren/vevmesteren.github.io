@@ -12,7 +12,7 @@ const host = (u: string) => { try { return new URL(u).host.replace(/^www\./, '')
 ---
 
 <header class="radar-header">
-	<p class="meta-line">Radar · {formatDate(post.data.date)} · {post.data.domain} · {n} source{n === 1 ? '' : 's'}</p>
+	<p class="meta-line">Radar · {formatDate(post.data.date)} · <a class="domain-link" href={`${base}/radar/${post.data.domain}/`}>{post.data.domain} radar</a> · {n} source{n === 1 ? '' : 's'}</p>
 	<h1 class="radar-title">{post.data.title}</h1>
 	<p class="radar-desc">{post.data.description}</p>
 </header>
@@ -54,6 +54,8 @@ const host = (u: string) => { try { return new URL(u).host.replace(/^www\./, '')
 <style>
 	.radar-header { padding: 48px 0 32px; border-bottom: var(--rule-heavy); }
 	.meta-line { margin: 0 0 20px; font: 400 var(--fs-meta)/1.5 var(--font-mono); color: var(--ink); }
+	.domain-link { color: var(--ink); font-weight: 700; border-bottom: 1px solid var(--ink); }
+	.domain-link:hover { color: var(--accent); border-bottom-color: var(--accent); }
 	.radar-title { margin: 0; font-size: var(--fs-feature); line-height: 0.95; font-weight: 800; font-stretch: 75%; letter-spacing: -0.03em; color: var(--ink); max-width: 1100px; }
 	.radar-desc { margin: 24px 0 0; font-size: var(--fs-lead); line-height: 1.4; font-weight: 500; color: var(--ink-3); max-width: 760px; }
 	.radar-hero { margin: 32px 0; padding: 0; border: 1px solid var(--ink); }
