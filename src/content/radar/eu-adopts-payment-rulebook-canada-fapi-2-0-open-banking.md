@@ -1,6 +1,6 @@
 ---
 title: "EU Adopts Its Payment Rulebook as Canada Locks In FAPI 2.0 for Open Banking"
-description: "European Parliament adopts PSD3/PSR on December 15 and Bank of Canada selects FAPI 2.0 as security profile for consumer-driven banking on December 11, as agent-access vulnerabilities reinforce the perimeter."
+description: "European Parliament adopts PSD3/PSR on December 15 and Bank of Canada selects FAPI 2.0 on December 11, as agent-access vulnerabilities reinforce the perimeter."
 date: 2026-12-15
 domain: reference-models
 tags: [radar, reference-models, open-banking, fapi-2-0, regulation]
@@ -14,7 +14,6 @@ sources:
   - https://openfinance.id/regulation
   - https://www.swift.com/insights/news/swift-accepts-community-request-extend-structured-address-migration-iso-20022-payment-messages
 draft: false
-ai: { tldr: true, askAuthor: true, translate: true, quiz: false, readNext: true }
 ---
 
 The European Parliament voted on December 15 to adopt the Payment Services Regulation and the third Payment Services Directive, completing the EU's overhaul of payment services rules. The package mandates FAPI 2.0 as the open banking security baseline, shifts fraud liability to payer payment service providers (the PSP refunds first unless it proves gross negligence), and makes online platforms liable under the Digital Services Act for failing to remove fraudulent content. The rules apply 21 months after entry into force, likely late 2028.
