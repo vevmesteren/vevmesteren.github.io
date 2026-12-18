@@ -23,7 +23,7 @@
   status: open-source
 
 - name: My personal multi-profile Agent Harness
-  summary: "An AI workforce I architect rather than prompt. Two profiles: one decides what to build and whether it's right, the other writes the code, runs the tests and ships the PRs. Every design goes through an adversarial review board, and no agent verifies its own work. 673 merged PRs so far."
+  summary: "An AI workforce I architect rather than prompt. Five small swarms, each with its own lane: one decides what to build and whether it's right, another writes the code, runs the tests and ships the PRs, the rest run research and publishing around the clock. No agent verifies its own work — a separate always-on checker with no AI in it confirms every promised piece landed and the tests actually ran before anything gets marked done. 673 merged PRs so far."
   stack: Hermes · OpenRouter
   status: private
   statusLabel: "Private, running"
