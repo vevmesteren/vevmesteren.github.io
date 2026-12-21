@@ -8,9 +8,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check": "astro check",
-    "ai:meta": "node scripts/ai-meta.mjs",
-    "ai:alt": "node scripts/ai-alt.mjs"
+    "check": "astro check"
   },
   "dependencies": {
     "@astrojs/mdx": "8.1.3",

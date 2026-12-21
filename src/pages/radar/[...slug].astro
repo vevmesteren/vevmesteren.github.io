@@ -2,7 +2,6 @@
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import RadarLayout from '../../components/RadarLayout.astro';
-import ReadNext from '../../components/ReadNext.astro';
 import { getRadar, readingTime } from '../../lib/posts';
 
 export async function getStaticPaths() {
@@ -24,5 +23,4 @@ const ogImage = `${base}/og-image/radar/${post.id}.png`;
 	<RadarLayout post={post} related={related}>
 		<Content />
 	</RadarLayout>
-	{post.data.ai.readNext && <ReadNext current={path} />}
 </Base>

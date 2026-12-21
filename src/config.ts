@@ -27,29 +27,11 @@ export const site = {
 		{ href: '/workshop/', label: 'Workshop' },
 		{ href: '/about/', label: 'About' },
 	],
-	ai: {
-		// This key is designed to be public: it ends up in the HTML like an analytics ID and can only spend this account's allowance.
-		// Get a free one (1,000,000 tokens, one time, no monthly reset) at https://onetagai.com or:
-		//   curl -X POST https://onetagai.com/api/signup -H "Content-Type: application/json" -d '{"email":"you@example.com"}'
-		// Put the key in .env as PUBLIC_ONETAG_KEY, or paste it here.
-		key: import.meta.env.PUBLIC_ONETAG_KEY || 'YOUR_ONETAG_KEY',
-		site: 'https://onetagai.com',
-		// Languages offered by "Translate this post". Codes are BCP 47; the label is shown to readers.
-		languages: [
-			{ code: 'en', label: 'English' },
-			{ code: 'de', label: 'Deutsch' },
-			{ code: 'fr', label: 'Français' },
-			{ code: 'es', label: 'Español' },
-			{ code: 'ja', label: '日本語' },
-			{ code: 'pt-BR', label: 'Português' },
-			{ code: 'zh-Hans', label: '中文' },
-		],
-	},
+	// AI features removed 2026-12-21: the OneTag AI web SDK (onetagai.com) was retired by the
+	// provider and every ask/translate/summarize call 404'd. Search is now local (Pagefind).
 	analytics: {
 		// GA4 measurement ID (not GTM container ID). Public by design — ships in HTML like any analytics tag.
 		gaId: 'G-D1V9V4KMG9',
 	},
 	postsPerPage: 10,
 } as const;
-
-export const hasKey = !/^YOUR_/.test(site.ai.key) && site.ai.key.length > 0;

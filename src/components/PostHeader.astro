@@ -21,7 +21,7 @@ const num = String(number).padStart(2, '0');
 	<h1 class="post-title">{post.data.title}</h1>
 	<div class="post-sub">
 		<p class="post-desc">{post.data.description}</p>
-		<PostTools tldr={ai.tldr} translate={ai.translate} askAuthor={ai.askAuthor} title={post.data.title} />
+		<PostTools title={post.data.title} />
 	</div>
 </header>
 

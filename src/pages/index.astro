@@ -5,7 +5,6 @@ import Timeline from '../components/Timeline.astro';
 import FeaturedPost from '../components/FeaturedPost.astro';
 import SectionIndex from '../components/SectionIndex.astro';
 import BuildsTable from '../components/BuildsTable.astro';
-import ReaderFit from '../components/ReaderFit.astro';
 import { getEssays, getWorkshop, getRadar, getPosts } from '../lib/posts';
 
 const [essays, workshop, radar, allPosts] = await Promise.all([getEssays(), getWorkshop(), getRadar(), getPosts()]);
@@ -27,5 +26,4 @@ const ogImage = `${base}/og-image/index.png`;
 	{featured && <FeaturedPost post={featured} number={featuredNumber} />}
 	<SectionIndex columns={columns} />
 	<BuildsTable />
-	<ReaderFit />
 </Base>
