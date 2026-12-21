@@ -1,6 +1,7 @@
 ---
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import Sources from '../../components/Sources.astro';
 import PostHeader from '../../components/PostHeader.astro';
 import PostLayout from '../../components/PostLayout.astro';
 import DiagramZoom from '../../components/DiagramZoom.astro';
@@ -28,4 +29,13 @@ const ogImage = `${base}/og-image/blog/${post.id}.png`;
 		<Content />
 	</PostLayout>
 	<DiagramZoom />
+	{post.data.sources && post.data.sources.length > 0 && (
+		<div class="post-sources"><Sources sources={post.data.sources} /></div>
+	)}
 </Base>
+
+<style is:global>
+	/* Align the sources block with the essay body column of the 12-col layout. */
+	.post-sources { padding: 0 max(24px, calc((100% - 1100px) / 2)); }
+	.post-sources .sources { max-width: 760px; margin: 0 auto; }
+</style>

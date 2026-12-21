@@ -25,6 +25,8 @@ const blog = defineCollection({
 			coverAlt: z.string().optional(),
 			draft: z.boolean().default(false),
 			kind: z.enum(['essay', 'workshop']).optional(),
+			// External references. Rendered as a Sources section at the end of the essay.
+			sources: z.array(z.string().url()).optional(),
 			ai: aiFlags,
 			takeaways: z.array(z.string()).optional(),
 		}),
