@@ -40,10 +40,16 @@
 	}
 	.dz-stage svg { display: block; max-width: none !important; height: auto !important; }
 	.dz-toolbar {
-		position: fixed; top: 16px; right: 16px;
+		position: fixed; top: 12px; right: 12px; z-index: 2;
 		display: flex; gap: 8px; align-items: center;
 		font: 400 12px/1 var(--font-mono, monospace);
 		color: #fff;
+		/* Solid chip so buttons stay legible over the white diagram on any viewport */
+		background: rgba(15, 23, 42, 0.9);
+		border: 1px solid rgba(255, 255, 255, 0.3);
+		border-radius: 999px;
+		padding: 4px 8px;
+		box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
 	}
 	.dz-toolbar .dz-zoomlevel { min-width: 48px; text-align: center; opacity: 0.7; }
 	.dz-toolbar button {
