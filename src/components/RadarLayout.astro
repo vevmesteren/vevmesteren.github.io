@@ -3,12 +3,12 @@
 import type { RadarPost } from '../lib/posts';
 import { formatDate } from '../lib/posts';
 import { Image } from 'astro:assets';
+import Sources from './Sources.astro';
 
 interface Props { post: RadarPost; related?: RadarPost[] }
 const { post, related = [] } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const n = post.data.sources.length;
-const host = (u: string) => { try { return new URL(u).host.replace(/^www\./, ''); } catch { return u; } };
 ---
 
 <header class="radar-header">
@@ -27,18 +27,7 @@ const host = (u: string) => { try { return new URL(u).host.replace(/^www\./, '')
 	<div class="prose"><slot /></div>
 </article>
 
-<section class="radar-sources">
-	<h2 class="sources-head">Sources</h2>
-	<ol class="sources-list">
-		{post.data.sources.map((url, i) => (
-			<li>
-				<span class="num">{String(i + 1).padStart(2, '0')}</span>
-				<a href={url}>{host(url)}</a>
-				<span class="url">{url}</span>
-			</li>
-		))}
-	</ol>
-</section>
+<Sources sources={post.data.sources} />
 
 {related.length > 0 && (
 	<section class="radar-related">
@@ -61,14 +50,7 @@ const host = (u: string) => { try { return new URL(u).host.replace(/^www\./, '')
 	.radar-hero { margin: 32px 0; padding: 0; border: 1px solid var(--ink); }
 	.radar-hero img { display: block; width: 100%; height: auto; }
 	.radar-body { padding: 36px 0; max-width: 760px; }
-	.radar-sources { padding: 32px 0; border-top: var(--rule-heavy); }
-	.sources-head, .related-head { margin: 0 0 16px; font: 700 var(--fs-meta)/1 var(--font-mono); text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink); }
-	.sources-list { list-style: none; margin: 0; padding: 0; }
-	.sources-list li { display: grid; grid-template-columns: 40px minmax(0, 200px) 1fr; column-gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--hairline); font-size: 15px; align-items: baseline; }
-	.sources-list .num { font: 400 var(--fs-meta-sm)/1 var(--font-mono); color: var(--faint); }
-	.sources-list a { font-weight: 700; color: var(--ink); border-bottom: 1px solid var(--ink); }
-	.sources-list a:hover { color: var(--accent); border-bottom-color: var(--accent); }
-	.sources-list .url { font: 400 var(--fs-meta-sm)/1.4 var(--font-mono); color: var(--muted); overflow-wrap: anywhere; }
+	.related-head { margin: 0 0 16px; font: 700 var(--fs-meta)/1 var(--font-mono); text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink); }
 	.radar-related { padding: 32px 0 64px; border-top: var(--rule); }
 	.related-list { list-style: none; margin: 0; padding: 0; }
 	.related-list li { border-bottom: 1px solid var(--hairline); }

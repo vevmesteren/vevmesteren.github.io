@@ -28,4 +28,8 @@ const host = (url: string) => new URL(url).hostname.replace(/^www\./, '');
 	.sources-list a { font-weight: 700; color: var(--ink); border-bottom: 1px solid var(--ink); }
 	.sources-list a:hover { color: var(--accent); border-bottom-color: var(--accent); }
 	.sources-list .url { font: 400 var(--fs-meta-sm)/1.4 var(--font-mono); color: var(--muted); overflow-wrap: anywhere; }
+	@media (max-width: 640px) {
+		.sources-list li { grid-template-columns: 40px 1fr; }
+		.sources-list .url { grid-column: 2; margin-top: 4px; }
+	}
 </style>
