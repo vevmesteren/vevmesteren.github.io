@@ -1,6 +1,6 @@
 ---
 title: "TD and RBC Put Dollar Figures on AI as Agent Governance Moves Into the Gateway"
-description: "Canada's banks attach hard numbers to AI value, Nubank opens an agentic banking team in Toronto, and policy-as-code lands in the API gateway. The agent layer is converging on infrastructure everyone already runs."
+description: "Canada's banks attach hard numbers to AI value, Nubank opens an agentic banking team in Toronto, and policy-as-code lands in the API gateway."
 date: 2026-12-22
 kind: radar
 domain: architecture
