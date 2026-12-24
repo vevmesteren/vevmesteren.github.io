@@ -23,7 +23,7 @@ This was the year banks discovered personal AI agents, and their first collectiv
 
 There is something almost refreshing about the honesty. For years banks published open-banking APIs with the enthusiasm of a cat being shown a bath. The block wall at least says what it is.
 
-The question is what the wall is *for* — because the events of a single December fortnight suggest it is not a policy. It is a posture. And postures, unlike policies, mutate under pressure.
+The question is what the wall is *for*, because the events of a single December fortnight suggest it is not a policy. It is a posture. And postures, unlike policies, mutate under pressure.
 
 ## The terms of service pick up where the wall left off
 
