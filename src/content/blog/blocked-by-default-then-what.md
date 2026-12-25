@@ -14,7 +14,7 @@ sources:
   - https://www.checkout.com/newsroom/checkout-com-and-twin-partner-to-power-agentic-commerce-in-europe
   - https://www.chinafintech.com/2026/12/23/unionpay-agentic-payment-open-cooperation-kya/
   - https://decentralisedfinance.tabinsights.com/article/leading-banks-and-fintechs-open-up-to-ai-agents-but-retain-transaction-control
-draft: true
+draft: false
 ---
 
 ## Nobody expects the block wall
