@@ -30,6 +30,23 @@ Three implementations define the current design space, and they disagree product
 
 **The bank-run permission layer.** The FCA's guidance for personal AI agents requires firms that let agents in to verify identity and authority, define permitted scope, and handle complaints when agents misbehave, with agents routed through secure regulated channels rather than customer credentials. Nubank's customer-facing template (agents may read accounts and prepare Pix payments, with daily caps, per-payment in-app review, full logs, instant revocation) is this doctrine shipped as a product.
 
+```mermaid
+flowchart TB
+    subgraph anchors ["Three KYA trust anchors (who vouches for the agent)"]
+        R["The registry<br/>UnionPay KYA registry,<br/>Mastercard credential directory"]
+        W["The network<br/>Visa Agentic Ready<br/>authenticated tokens"]
+        P["The bank's own consent layer<br/>Nubank template: caps,<br/>per-payment review, kill switch"]
+    end
+    AG["AI agent<br/>identity + mandate"] --> R
+    AG --> W
+    AG --> P
+    R -->|"issues a credential"| TX["Banking transaction<br/>scope: what, up to how much,<br/>until when, revocable by whom"]
+    W -->|"authenticates the token"| TX
+    P -->|"defines permitted scope"| TX
+    style AG fill:#1e3a5f,color:#fff
+    style TX fill:#b45309,color:#fff
+```
+
 ## How does KYA compare to KYC?
 
 Same skeleton, different joints:

@@ -26,6 +26,16 @@ Mastercard and Wio Bank are turning the UAE's digital bank into what they call t
 
 The design choice worth noticing: enrollment by default. Every cardholder enters the agent credential directory unless they opt out, which inverts the usual bank posture of treating the agent as a suspect at the door. It is the difference between a club that photographs guests and one that issues membership cards.
 
+```mermaid
+flowchart LR
+    A["AI agent<br/>holds a scoped token"] -->|"agent-initiated<br/>payment"| M["Merchant / acquirer<br/>(Agentic Ready acceptance)"]
+    M -->|"authenticated<br/>network token"| N["Card network<br/>Visa / Mastercard credential directory"]
+    N -->|"network-authenticated<br/>transaction"| B["Issuing bank<br/>already honors these rails"]
+    style A fill:#1e3a5f,color:#fff
+    style N fill:#b45309,color:#fff
+    style B fill:#1e3a5f,color:#fff
+```
+
 ## Does this go around the banks that block?
 
 Yes, structurally. Agent-initiated authorizations travel the acceptance chain: the merchant's acquirer recognizes the agent, the network authenticates the token, and the issuing bank sees a network-authenticated transaction on rails it already honors. A bank can refuse to build agent channels, as HSBC did on December 16, but the agent payments themselves will keep arriving through the front door of the card network, wearing the network's credentials rather than the bank's permission slip.
