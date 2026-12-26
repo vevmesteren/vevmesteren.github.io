@@ -143,5 +143,14 @@ const isActive = (href: string) => path === href || (href !== '/' && path.starts
 				</nav>
 			</div>
 		</footer>
+		<script>
+			// Render mermaid diagrams only on pages that contain them (lazy import, self-hosted)
+			const els = document.querySelectorAll('.mermaid');
+			if (els.length > 0) {
+				const mermaid = (await import('mermaid')).default;
+				mermaid.initialize({ startOnLoad: false, theme: 'dark', securityLevel: 'strict' });
+				await mermaid.run({ querySelector: '.mermaid' });
+			}
+		</script>
 	</body>
 </html>
