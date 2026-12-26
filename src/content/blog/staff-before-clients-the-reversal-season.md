@@ -12,7 +12,7 @@ sources:
   - https://www.rbc.com/investor-relations/_assets-custom/pdf/2026q4strategicupdate.pdf
   - https://www.reuters.com/business/world-at-work/santander-reduces-proposed-job-cuts-tech-unit-below-2000-union-says-2026-12-15/
   - https://www.mckinsey.com/~/media/mckinsey/industries/financial%20services/our%20insights/global%20banking%20annual%20review%202026%20part%202/global-banking-annual-review-2026-the-ai-disruption-dividend.pdf
-draft: true
+draft: false
 ---
 
 ## The savings everyone is chasing
