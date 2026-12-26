@@ -4,6 +4,7 @@ description: "Visa's Agentic Ready acceptance network reaches 140+ participants 
 date: 2026-12-26
 tags: [radar, banking, ai-agents, payments, networks]
 kind: radar
+domain: banking
 sources:
   - https://www.visa.com/en-ua/newsroom/agentic-ready-program-to-acceptance-ecosystem
   - https://thepaypers.com/payments/news/visa-extends-agentic-ready-programme-to-cemea-acceptance-ecosystem
