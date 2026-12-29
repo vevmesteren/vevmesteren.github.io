@@ -1,6 +1,6 @@
 ---
 title: "Meta's Muse Reached Bank Accounts Through One Aggregator"
-description: "Meta launched Muse with Plaid-powered bank connections and Stripe checkout: every major US AI assistant now touches bank data through one company."
+description: "Muse has read US bank accounts through one aggregator since September; its EU arrival on December 7 completes the map: every major US AI assistant touches bank data through one company."
 date: 2026-12-28
 draft: false
 kind: radar
@@ -15,7 +15,7 @@ sources:
   - https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents
 ---
 
-Meta launched Muse with Plaid-powered connections to US bank accounts and checkout through Stripe, and that quietly completed a map I have been drawing on the [banking radar](/radar/banking/) for months: every major US personal AI assistant, ChatGPT, Claude, Gemini, Grok and now Muse, reaches bank accounts through the same aggregator. Plaid has also been running Agent Detection since November 16, a signal that tells banks whether a person or an AI agent is behind an interaction. The permission layer between agents and money is being assembled, and the banks are not holding the pen.
+Meta's Muse has connected to US bank accounts through Plaid since its September launch, with checkout through Stripe, and its arrival in the EU on December 7 quietly completed a map I have been drawing on the [banking radar](/radar/banking/) for months: every major US personal AI assistant, ChatGPT, Claude, Gemini, Grok and now Muse, reaches bank accounts through the same aggregator. Plaid has also been running Agent Detection since November 16, a signal that tells banks whether a person or an AI agent is behind an interaction. The permission layer between agents and money is being assembled, and the banks are not holding the pen.
 
 The detail worth sitting with is that none of this required a bank to open a door. Plaid access is consent-based API access, the exact channel that banks' own terms carve out as the approved route while they block password sharing. HSBC can print "do not share login details with third-party agents" in bold, and it does, but the aggregator goes around the peephole entirely.
 
